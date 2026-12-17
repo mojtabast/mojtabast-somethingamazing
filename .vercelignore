@@ -1,0 +1,9 @@
+.git
+.github
+.DS_Store
+**/.DS_Store
+README.md
+**/*.zip
+**/*.map
+**/Gruntfile.js
+**/gulpfile.js
