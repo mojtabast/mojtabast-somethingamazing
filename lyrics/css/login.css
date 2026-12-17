@@ -1,0 +1,368 @@
+.login{
+	position: relative;
+	width: 100%;
+	height: 100%;
+	background-image: url('../img/intro.jpg');
+	background-size: 100% auto;
+	background-size: cover;
+	background-position: 50% 50%;
+}
+.login .bg{
+	position: absolute;
+	width: 100%;
+	height: 100%;
+	background-color: rgba(255,255,255,0.2);
+}
+.login .content{
+	position: relative;
+	width: 100%;
+	height: 100%;	
+	z-index: 9;
+}
+.login nav{
+	display: block;
+	width: 97%;
+	padding: 1.5%;
+}
+.login nav .logo{
+    float: right;
+    font: 2rem/1.7rem yekan;
+    display: block;
+    color: #333;
+}
+.login nav ul{
+    list-style: none;
+    float: left;
+	margin: 0;
+}
+.login nav ul li{
+    float: right;
+    margin-right: 1rem;
+}
+.login nav ul li a{
+    font: 1.4rem yekan;
+    color: #333;
+}
+.login nav ul li a:hover{
+    color: #00B37A;
+}
+.login nav .register-btn{
+	background: #00B37A;
+	padding: 0.2rem 1rem;
+	border-radius: 0.2rem;
+	color: #fff;
+}
+.login nav .register-btn:hover{
+	background: #009B69;
+	color: #eee;
+}
+.login .login-box{
+	position: relative;
+	width: 50%;		
+	max-width: 30rem;		
+	margin: auto;
+	top: 40%;
+	-webkit-transform: translateY(-50%);
+}
+.login .login-box-top{
+	padding: 0.5rem 1rem;
+	border-bottom: 1px solid rgba(0, 0, 0, 0.03);
+	text-align: center;
+}
+.login .login-box-top a{
+	display: inline-block;
+	padding-left: 1rem;
+	font: 1.5rem yekan;
+	color: rgba(0, 0, 0, 0.2);
+}
+.login .login-box-top a.selected,.login .login-box-top a.selected:hover{
+	color: #333;
+}
+.login .login-box-top a:hover{
+	color: rgba(0, 0, 0, 0.5);
+}
+.login .login-box-bottom{
+	position: relative;
+}
+.login .txt{
+	padding: 1%;
+	width: 100%;
+	height: 3rem;
+	border: 0;
+	font: 1.2rem yekan;
+	margin-top: 1rem;
+	background: rgba(255,255,255,0.18);
+	box-shadow: 0 0 10px rgba(0, 0, 0, 0.03);
+	border-radius: 3px;
+}
+.login .txt:focus{
+	border: 0;
+	outline: 0;
+}
+.login .txt::-webkit-input-placeholder {
+   color: #999;
+}
+.login .txt:-moz-placeholder { /* Firefox 18- */
+   color: #999;  
+}
+.login .txt::-moz-placeholder {  /* Firefox 19+ */
+   color: #999;  
+}
+.login .txt:-ms-input-placeholder {  
+   color: #999;  
+}
+.login .send{
+	margin-top: 1rem;
+}
+
+.login .send .remember [type=checkbox]{
+	display: none;
+}
+.login .send .remember label{
+	color: rgba(255, 255, 255, 0.3);
+	font: 1.2rem yekan;	
+	cursor: pointer;
+}
+.login .send .remember{
+	display: inline-block;
+	padding: 0.5rem 0;	
+	cursor: pointer;
+}
+.login .send .remember label:before{
+	content: '';
+	width: 0.9rem;
+	height: 0.9rem;
+	display: inline-block;
+	background: rgba(255, 255, 255, 0.3);
+	vertical-align: middle;
+	margin-left: 0.5rem;
+	border-radius: 100%;
+	-webkit-transition: all 0.5s;
+	transition: all 0.5s;
+	border: 2px solid transparent
+}
+.login .send .remember span{
+	display: inline-block;
+	vertical-align: middle;
+	-webkit-transition: all 0.5s;
+	transition: all 0.5s;	
+}
+.login .send .remember [type=checkbox]:checked+label{
+	color: #fff;
+}
+.login .send .remember [type=checkbox]:checked+label:before{
+	border:2px solid rgba(255, 255, 255, 1);
+	background: none;
+}
+.login .send .submit{
+	display: inline-block;
+	padding: 0.5rem 1rem;
+	border: 2px solid rgba(255, 255, 255, 0.5);
+	font: 1.2rem yekan;
+	color: #fff;
+	border-radius: 3px;
+	float: left;
+}
+.login .send .submit:hover{
+	color: #00B37A; 
+	border-color: #00B37A; 
+}
+.login .socials{
+	font-size: 2.3rem;
+	margin-top: 3rem;
+	text-align: center;
+}
+.login .title{
+	display: inline-block;
+	font: 1.5rem yekan;
+	vertical-align: middle;
+	color: rgba(255, 255, 255, 0.5);
+}
+.login .socials i{
+	display: inline-block;
+	vertical-align: middle;
+	color: rgba(255, 255, 255, 0.5);
+}
+.login .socials .icon-facebook2:hover{
+	color: #2558F7;
+}
+.login .socials .icon-twitter2:hover{
+	color: #00C4E9;
+}
+.login .socials .icon-googleplus2:hover{
+	color: #D60000;
+}
+
+
+.login .register{
+	position: relative;
+	z-index: 1;
+}
+.login .steps{
+	list-style: none;
+	margin: 0;
+	margin-top: 2rem;
+	padding: 0;
+	position: relative;
+	height: 2rem;
+}
+.login .steps li{
+	position: absolute;
+
+}
+.login .steps li:nth-child(n+2){
+	opacity: 0;
+}
+.login .steps li{ 
+	display: block;
+	font: 1.3rem yekan;
+	color: rgba(255, 255, 255, 0.9);
+}
+.login .hide{
+	-webkit-animation: hideStep 0.5s both;
+	animation: hideStep 0.5s both;	
+}
+.login .hide2{
+	-webkit-animation: hideStep 0.5s 0.5s both;
+	animation: hideStep 0.5s 0.5s both;	
+}
+.login .show{
+	opacity: 0;
+	-webkit-animation: showStep 0.5s 0.5s both;
+	animation: showStep 0.5s 0.5s both;
+}
+@-webkit-keyframes hideStep{
+	0%{top: 0;opacity: 1;}
+	100%{top: 0.5rem;opacity: 0;}
+}
+@-moz-keyframes hideStep{
+	0%{top: 0.5rem;opacity: 0;}
+	100%{top: 0rem;opacity: 1;}
+}
+@-o-keyframes hideStep{
+	0%{top: 0.5rem;opacity: 0;}
+	100%{top: 0rem;opacity: 1;}
+}
+@keyframes hideStep{
+	0%{top: 0.5rem;opacity: 0;}
+	100%{top: 0rem;opacity: 1;}
+}
+
+@-webkit-keyframes showStep{
+	0%{top: 0.5rem;opacity: 0;}
+	100%{top: 0rem;opacity: 1;}
+}
+@-moz-keyframes showStep{
+	0%{top: 0.5rem;opacity: 0;}
+	100%{top: 0rem;opacity: 1;}
+}
+@-o-keyframes showStep{
+	0%{top: 0.5rem;opacity: 0;}
+	100%{top: 0rem;opacity: 1;}
+}
+@keyframes showStep{
+	0%{top: 0.5rem;opacity: 0;}
+	100%{top: 0rem;opacity: 1;}
+}
+.login .input{
+	position: relative;
+	margin-top: 0.5rem;
+}
+.login .input form{
+	margin: 0;
+}
+.login .input .txt{
+	margin-top: 0;
+	border-radius: 3px 3px 0 0;
+	font-family: arial;
+	color: rgba(255,255,255,0.8);
+}
+.login .next{
+	display: inline-block;
+	position: absolute;
+	left: 0;
+	top: 50%;
+	-webkit-transform: translateY(-50%);
+	transform: translateY(-50%);
+	color: rgba(255,255,255,0.4);
+	font-size: 1.5rem;
+	margin-left: 0.7rem;
+}
+.login .next:hover{
+	color: rgba(255,255,255,0.9);
+}
+.login .status{
+	position: relative;
+	width: 100%;
+	height: 0.2rem;	
+	box-shadow: 0 1px 4px -1px rgba(0, 0, 0, 0.1);
+	overflow: hidden;
+}
+.login .status .bg{
+	width: 100%;
+	height: 0.2rem;
+	background: rgba(255,255,255,0.3);
+}
+.login .status .level{
+	width: 0;
+	background: rgba(255,255,255,0.6);
+	height: 0.2rem;
+	-webkit-transition: all 0.5s;
+	transition: all 0.5s;
+}
+.login .register-info{
+	position: absolute;
+	top: 0;
+	width: 100%;
+	opacity: 0;
+}
+.login .register-info table{
+	width: 100%;
+}
+.login .register-info table td{
+	font: 1.3rem yekan;
+}
+.login .register-info table td:nth-child(2n){
+	font: 1.3rem arial !important;
+	color: #555;
+	text-align: left;
+}
+.login .register-info .terms{
+	font: 1rem yekan;
+	margin: 1rem 0;
+}
+.login .register-info .terms a{
+	color: #001BA7;
+}
+.login .register-info .buttons{
+	margin-top: 1rem;
+	text-align: center;
+}
+.login .register-info .buttons a{
+	display: inline-block;
+	padding: 0.2rem 1rem;
+	font: 1.2rem yekan;
+	border-radius: 3px;
+	margin-left: 0.5rem;
+	-webkit-transition: all 0.5s;
+}
+.login .register-info .buttons a i{
+	vertical-align: sub;
+	margin-left: 0.5rem;	
+}
+.login .register-info .buttons .confirm{
+	border: 2px solid green;
+	color: green;
+}
+.login .register-info .buttons .confirm:hover{
+	border: 2px solid #14A700;
+	color: #14A700;
+}
+.login .register-info .buttons .cancel{
+	border: 2px solid #DF0A0A;
+	color: #DF0A0A;
+}
+.login .register-info .buttons .cancel:hover{
+	border: 2px solid #F65151;
+	color: #F65151;
+}

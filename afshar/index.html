@@ -1,0 +1,73 @@
+<html>
+	<head>
+		<title>Mahnaz Afshar official website - وب‌سایت رسمی مهناز افشار</title>
+		<meta charset="utf-8">
+		<link rel="stylesheet" type="text/css" href="css/style.css">
+	</head>
+	<body>
+
+	    <div class="pages">
+			<section class="intro">
+			
+				<div class="info">
+					<a href="#" class="logo">Mahnaz Afshar</a>
+					<div class="langs">
+						<a href="#" class="en-lang">English</a>					
+						<a href="#" class="fa-lang">فارسی</a>
+					</div>
+				</div>
+				
+				<div class="menu">
+					<a href="#" class="menu-logo">Mahnaz Afshar</a>
+					<div class="links">
+						<a href="news.html">News</a>
+						<a href="gallery.html">Pictures</a>
+						<a href="videos.html">Videos</a>
+						<a href="#">About</a>
+						<a href="#">Contact</a>
+					</div>
+				</div>
+
+				<div class="socials">
+					<a href="#" class="fb"><i class="icon-facebook"></i>Facebook</a>
+					<a href="#" class="twitter"><i class="icon-twitter"></i> Twitter</a>
+					<a href="#" class="instagram"><i class="icon-instagram"></i> Instagram</a>
+					<a href="#" class="youtube"><i class="icon-youtube"></i> Youtube</a>
+				</div>			
+			</section>
+			<section class="fa-intro">
+				<div class="fa-menu">
+					<a href="#" class="fa-menu-logo">مهناز افشار</a>
+					<div class="fa-links">
+						<a href="news.html">اخبار</a>
+						<a href="gallery.html">تصاویر</a>
+						<a href="videos.html">ویدیوها</a>
+						<a href="#">درباره</a>
+						<a href="#">تماس</a>
+					</div>
+				</div>
+
+				<div class="fa-socials">
+					<a href="#" class="fb"><i class="icon-facebook"></i>فیس‌بوک</a>
+					<a href="#" class="twitter"><i class="icon-twitter"></i> توییتر</a>
+					<a href="#" class="instagram"><i class="icon-instagram"></i> اینستاگرم</a>
+					<a href="#" class="youtube"><i class="icon-youtube"></i> یوتوب</a>
+				</div>	
+			</section>
+		</div>
+        <script type="text/javascript">
+            document.querySelector('.en-lang').onclick = function(){
+
+                document.querySelector('.intro').classList.add('page2');
+                return false;
+            };
+            document.querySelector('.fa-lang').onclick = function(){
+
+                document.querySelector('.fa-intro').classList.add('page3-2');
+                document.querySelector('.intro').classList.add('page3-1');
+                return false;
+            };
+        </script>
+
+	</body>
+</html>

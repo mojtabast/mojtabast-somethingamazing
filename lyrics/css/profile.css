@@ -1,0 +1,299 @@
+.profile-page{
+	position: relative;
+	width: 100%;
+	min-height: 100%;
+	background-image: url('../img/intro.jpg');
+	background-size: 100% auto;
+	background-size: cover;
+	background-position: 50% 50%;
+}
+.profile-page .bg{
+	position: absolute;
+	width: 100%;
+	min-height: 100%;
+	background-color: rgba(255,255,255,0.2);
+}
+.profile-page .content{
+	position: relative;
+	width: 100%;
+	z-index: 9;
+	overflow: hidden;
+}
+.profile-page nav{
+	display: block;
+	width: 97%;
+	padding: 1.5%;
+	overflow: hidden;
+}
+.profile-page nav .logo{
+    float: right;
+    font: 2rem/1.7rem yekan;
+    display: block;
+    color: #333;
+}
+.profile-page nav ul{
+    list-style: none;
+    float: left;
+	margin: 0;
+}
+.profile-page nav ul li{
+    float: right;
+    margin-right: 1rem;
+}
+.profile-page nav ul li a{
+    font: 1.4rem yekan;
+    color: #333;
+}
+.profile-page nav ul li a:hover{
+    color: #00B37A;
+}
+.profile-page nav .register-btn{
+	background: #00B37A;
+	padding: 0.2rem 1rem;
+	border-radius: 0.2rem;
+	color: #fff;
+}
+.profile-page nav .register-btn:hover{
+	background: #009B69;
+	color: #eee;
+}
+.profile-page .top{
+	position: relative;
+	width: 100%;
+	margin-top: 10%;
+	z-index: 9;
+}
+.profile-page .profile{
+	position: relative;
+	width: 70%;
+	margin: auto;
+	background: rgba(255, 255, 255, 0.6);
+	box-shadow: 1px 3px 5px rgba(0, 0, 0, 0.11);
+	border-radius: 3px;
+	border-top: 1px solid #FFF;
+	min-height: 10rem;
+}
+.profile-page .profile-picture{
+	position: absolute;
+	display: block;
+	right: -5rem;
+}
+.profile-page .profile-picture img{
+	width: 10rem;
+	height: 10rem;
+	border-radius: 100%;
+}
+.profile-page .profile-base{
+	position: relative;
+	height: 10rem;
+	padding-right: 5rem;
+}
+.profile-page .profile-info{
+	position: relative;
+	top: 50%;
+	width: 58%;
+	float: right;
+	padding: 0 1%;
+	-webkit-transform: translateY(-50%);
+	transform: translateY(-50%);
+}
+.profile-page .profile-info .name{
+	display: block;
+	font: 3rem yekan;
+	cursor: pointer;
+}
+.profile-page .profile-info .name .position{
+	position: relative;
+	display: inline-block;
+}
+.profile-page .profile-info .name .current{
+	position: relative;
+	display: inline-block;
+	padding: 0 1rem;
+}
+.profile-page .profile-info .name .current>span{
+	vertical-align: middle;
+}
+.profile-page .profile-info .name .current .edit{
+	font-size: 1rem;
+	display: inline-block;
+	vertical-align: middle;
+	color: #777;
+	padding: 0.5rem;
+}
+.profile-page .profile-info .name:hover .current{
+	background: #fff;
+	box-shadow: -2px 1px 5px rgba(0, 0, 0, 0.05);
+}
+.profile-page .profile-info .name .edit i{
+	vertical-align: sub;
+	margin-left: 0.3rem;
+}
+.profile-page .profile-info .name .editField{
+	position: absolute;
+	background: #fff;
+	top: 0;
+	right: 0;
+	width: 90%;
+	height: 90%;
+	padding: 5%;
+	-webkit-transition: opacity 0.5s;
+	transition: opacity 0.5s;
+	cursor: default;
+	visibility: hidden;
+	opacity: 0;
+}
+.profile-page .profile-info .name .editField.open{
+	width: auto;
+	height: auto;
+	min-width: 90%;
+	min-height: 90%;
+	box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+	visibility: visible;
+	opacity: 1;
+}
+.profile-page .profile-info .name .editField .field{
+	width: 94%;
+	margin-bottom: 0.5rem;
+	padding: 0 3%;
+}
+.profile-page .profile-info .name .editField .field>span{
+	font-size: 1rem;
+	color: #777;
+	display: block;
+}
+.profile-page .profile-info .name .editField .field>input{
+	margin-top: 0.3rem;
+	width: 100%;
+	padding: 2%;
+	border: 1px solid #f5f5f5;
+	font: 1rem mitra;
+}
+.profile-page .profile-info .name .editField .field a{
+	font-size: 1rem;
+	color: #666;
+	border: 1px solid #666;
+	padding: 0.3rem 1rem;
+	display: inline-block;
+	float: left;
+	margin-right: 0.5rem;
+}
+.profile-page .profile-info .name .editField .field a.ok{
+	border: 1px solid #35C708;
+	color: #35C708;
+}
+.profile-page .profile-info .name .editField .field a.cancel{
+	border: 1px solid #CE1D1D;
+	color: #CE1D1D;
+}
+.profile-page .profile-info .reg{
+	display: block;
+	font: 1rem yekan;
+	color: rgba(0, 0, 0, 0.21);
+	padding: 0 1rem;
+
+}
+.profile-page .profile-count{
+	position: relative;
+	top: 50%;
+	width: 40%;
+	float: left;
+	-webkit-transform: translateY(-50%);
+	transform: translateY(-50%);
+}
+.profile-page .profile-count>span{
+	display: inline-block;
+	font-family: yekan;
+	float: left;
+	text-align: center;
+	margin-left: 1.5rem;
+	padding-right: 1rem;
+	border-right: 1px solid rgba(255,255,255,0.3);
+}
+.profile-page .profile-count>span .number{
+	display: block;
+	font-size: 2.5rem;
+	color: #333;
+}
+.profile-page .profile-count>span .title{
+	display: block;
+	font-size: 1rem;
+	color: #777;
+}
+.profile-page .profile-count>span .title span{
+	display: block;
+	font-size: 1.2rem;
+}
+
+.profile-page .profile-activity,.profile-page .profile-drafts{
+	position: relative;
+	width: 70%;	
+	margin: 3rem auto;
+}
+.profile-activity .title,.profile-page .profile-drafts .title{
+	display: block;
+	overflow: hidden;
+	margin-bottom: 3rem;
+}
+.profile-activity .title .line,.profile-page .profile-drafts .title .line{
+	width: 35%;
+	float: right;
+	height: 1.8rem;
+	border-bottom: 1px solid rgba(153, 153, 153, 0.3);
+}
+.profile-activity .title .text,.profile-page .profile-drafts .title .text{
+	text-align: center;
+	font: 2rem yekan;
+	width: 30%;
+	float: right;
+	color: rgba(68, 68, 68, 0.5);
+}
+.profile-activity .recent{
+	width: 100%;
+	background: rgba(255, 255, 255, 0.6);
+	box-shadow: 1px 3px 5px rgba(0, 0, 0, 0.11);
+	border-radius: 3px;
+	border-top: 1px solid #FFF;	
+	overflow: hidden;
+	padding-top: 1.5rem;
+}
+.profile-activity .recent a{
+	display: block;
+	width: 20%;
+	float: right;
+	text-align: center;
+	height: 12rem;
+}
+.profile-activity .recent a img{
+	width: 8rem;
+	height: 8rem;
+	border-radius: 100%;
+	border: 2px solid transparent;
+	transition: all 1s;
+	-webkit-transition: all 1s;	
+}
+.profile-activity .recent a span{
+	display: block;
+	color: #333;
+	
+}
+.profile-activity .recent a:hover img{
+	border: 2px solid #00B37A;
+}
+.profile-activity .recent a:hover span{
+	color: #00B37A;
+}
+
+.profile-page .profile-drafts .drafts a{
+	display: block;
+	font: 1.3rem yekan;
+	color: #000;
+}
+.profile-page .profile-drafts .drafts a span{
+	font: 1rem mitra;
+	color: #555;
+	margin-right: 0.5rem;
+}
+.profile-page .profile-drafts .drafts a:hover{
+	color: #00B37A;
+}

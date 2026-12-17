@@ -1,0 +1,280 @@
+.results{
+	width: 100%;
+	background: #f9f9f9;
+}
+.results .box{
+	padding: 2rem 1.5% 1rem;
+	overflow: hidden;
+	margin-bottom: 3rem;
+}
+.results .box:last-child{
+	margin-bottom: 0;
+}
+.results .box .result-grid{
+	width: 20%;
+	height: 40%;
+	float: right;
+	-webkit-transform: scale(0.8);
+	transform: scale(0.8);
+	-webkit-transition: all 0.3s 0.2s;
+	transition: all 0.3s 0.2s;
+}
+.results .box .show{
+	-webkit-transform: scale(1);
+	transform: scale(1);
+}
+.results .box .title{
+	font: 2.3rem yekan;
+	margin-bottom: 2rem;
+	color: #525252;
+	border-bottom: 1px dashed #eee;
+}
+.results .box .title i{
+	margin-left: 0.5rem;
+	vertical-align: middle;
+}
+.results .box .content{
+	width: 100%;
+}
+.results .box .content a{
+	position: relative;
+	display: block;
+	width: 95%;
+	height: 95%;
+	-webkit-transition: all 0.5s;
+	transition: all 0.5s;
+	margin-bottom: 2rem;
+	border: 5% solid #f9f9f9;
+	overflow: hidden;
+	box-shadow: 0 0 0.5rem rgba(0, 0, 0, 0.3);
+}
+
+.results .result-grid  .singer .pic{
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	background-size: 100% auto;
+	background-size: cover;
+	background-position: 50% 50%;
+	-webkit-transform: scale(1.1);
+	transform: scale(1.1);
+	-webkit-transition: all 0.2s;
+}
+.results .result-grid  .singer .bg{
+	background:	-webkit-linear-gradient(transparent,rgba(0,0,0,0.5));
+	background:	-moz-linear-gradient(transparent,rgba(0,0,0,0.5));
+	background:	-o-linear-gradient(transparent,rgba(0,0,0,0.5));
+	background:	linear-gradient(transparent,rgba(0,0,0,0.5));
+	width: 100%;
+	height: 100%;
+	position: absolute;
+	top: 0;
+	right: 0;
+}
+.results .result-grid .singer .name{
+	position: absolute;
+	font: 1.7rem yekan;
+	color: #fff;
+	bottom: 1.5rem;
+	right: 5%;
+	-webkit-transition: all 0.2s;
+	transition: all 0.2s;	
+}
+
+.results .result-grid .singer:hover .name{
+	bottom: 5.5rem;
+	text-align:center;
+	color: rgba(255,255,255,0.85);
+}
+.results .result-grid .singer:hover .pic{
+	-webkit-transform: scale(1);
+	transform: scale(1);
+}
+.results .result-grid .singer:hover .content{
+	-webkit-transform: translateY(0);
+	transform: translateY(0);	
+}
+.results .result-grid .singer .content{
+	position: absolute;
+	bottom: 0;
+	width: 94%;
+	z-index: 11;
+	-webkit-transition: all 0.2s;
+	transition: all 0.2s;
+	background:	-webkit-linear-gradient(transparent,#000);
+	background:	-moz-linear-gradient(transparent,#000);
+	background:	-o-linear-gradient(transparent,#000);
+	background:	linear-gradient(transparent,#000);
+	padding: 3%;
+	-webkit-transform: translateY(100%);
+	transform: translateY(100%);
+}
+.results .result-grid .singer .content .single,.results .result-grid .singer .content .album,.results .result-grid .singer .content .followers{
+	font: 1rem yekan;
+	color: rgba(255,255,255,0.7);
+	display: inline-block;
+	text-align: center;
+	width: 30%;
+}
+.results .result-grid .singer .content .single>span,.results .result-grid .singer .content .album>span,.results .result-grid .singer .content .followers>span{
+	display:block;
+	font: 2rem yekan;
+	color: #fff;
+}
+.result-grid .single .pic{
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	background-size: 100% auto;
+	background-size: cover;
+	background-position: 50% 50%;
+	-webkit-transform: scale(1.1);
+	transform: scale(1.1);
+	-webkit-transition: all 0.2s;
+}
+.result-grid .single .bg{
+	background:	-webkit-linear-gradient(transparent,rgba(0,0,0,0.5));
+	background:	-moz-linear-gradient(transparent,rgba(0,0,0,0.5));
+	background:	-o-linear-gradient(transparent,rgba(0,0,0,0.5));
+	background:	linear-gradient(transparent,rgba(0,0,0,0.5));
+	width: 100%;
+	height: 100%;
+	position: absolute;
+	top: 0;
+	right: 0;
+}
+.result-grid .single .name{
+	position: absolute;
+	font: 1.7rem yekan;
+	color: #fff;
+	bottom: 0.5rem;
+	right: 5%;
+	-webkit-transition: all 0.2s;
+	transition: all 0.2s;	
+}
+
+.result-grid .single:hover .name{
+	bottom: 3.5rem;
+	text-align:center;
+	color: rgba(255,255,255,0.85);
+}
+.result-grid .single:hover .pic{
+	-webkit-transform: scale(1);
+	transform: scale(1);
+}
+.result-grid .single:hover .singerName{
+	-webkit-transform: translateY(0);
+	transform: translateY(0);	
+}
+.result-grid .single .singerName{
+	position: absolute;
+	bottom: 0;
+	width: 94%;
+	z-index: 11;
+	-webkit-transition: all 0.2s;
+	transition: all 0.2s;
+	background:	-webkit-linear-gradient(transparent,#000);
+	background:	-moz-linear-gradient(transparent,#000);
+	background:	-o-linear-gradient(transparent,#000);
+	background:	linear-gradient(transparent,#000);
+	padding: 5%;
+	-webkit-transform: translateY(100%);
+	transform: translateY(100%);
+	font: 1.3rem yekan;
+	color: rgba(255,255,255,0.7);
+}
+
+
+.result-grid .album .pic{
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	background-size: 100% auto;
+	background-size: cover;
+	background-position: 50% 50%;
+	-webkit-transform: scale(1.1);
+	transform: scale(1.1);
+	-webkit-transition: all 0.2s;
+}
+.result-grid .album .bg{
+	background:	-webkit-linear-gradient(transparent,rgba(0,0,0,0.5));
+	background:	-moz-linear-gradient(transparent,rgba(0,0,0,0.5));
+	background:	-o-linear-gradient(transparent,rgba(0,0,0,0.5));
+	background:	linear-gradient(transparent,rgba(0,0,0,0.5));
+	width: 100%;
+	height: 100%;
+	position: absolute;
+	top: 0;
+	right: 0;
+}
+.result-grid .album .name{
+	position: absolute;
+	font: 1.7rem yekan;
+	color: #fff;
+	bottom: 1.5rem;
+	right: 5%;
+	-webkit-transition: all 0.2s;
+	transition: all 0.2s;	
+}
+
+.result-grid .album:hover .name{
+	bottom: 5.5rem;
+	text-align:center;
+	color: rgba(255,255,255,0.85);
+}
+.result-grid .album:hover .pic{
+	-webkit-transform: scale(1);
+	transform: scale(1);
+}
+.result-grid .album:hover .content{
+	-webkit-transform: translateY(0);
+	transform: translateY(0);	
+}
+.result-grid .album .content{
+	position: absolute;
+	bottom: 0;
+	width: 94%;
+	z-index: 11;
+	-webkit-transition: all 0.2s;
+	transition: all 0.2s;
+	background:	-webkit-linear-gradient(transparent,#000);
+	background:	-moz-linear-gradient(transparent,#000);
+	background:	-o-linear-gradient(transparent,#000);
+	background:	linear-gradient(transparent,#000);
+	padding: 3%;
+	-webkit-transform: translateY(100%);
+	transform: translateY(100%);
+}
+.result-grid .album .part{
+	display: inline-block;
+	text-align: center;
+	width: 30%;
+	font: 1.3rem yekan;
+	vertical-align: middle;
+	color: rgba(255,255,255,0.8);
+}
+.result-grid .album .part2{
+	font: 1rem yekan;
+	color: rgba(255,255,255,0.7);
+	display: inline-block;
+	text-align: center;
+	width: 30%;
+	vertical-align: middle;	
+}
+.result-grid .album .part2>span{
+	display:block;
+	font: 2rem yekan;
+	color: #fff;
+}
+
+.results .notfound{
+	text-align: center;
+	padding: 10rem 0;
+	font: 3rem yekan;
+}

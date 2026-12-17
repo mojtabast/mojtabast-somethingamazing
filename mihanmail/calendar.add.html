@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>افزودن رویداد - example@mihanmail.ir</title>
+		<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+		<link rel="stylesheet" type="text/css" href="style.css"/>
+	</head>
+	<body>
+		<header class="header group">
+			<a href="inbox.html" class="logo">میهن‌میل</a>
+			<div class="user">
+				<span  class="pp"><img src="img/pp/2.jpg"></span>
+				<span class="name">کلنگ گیتس</span>
+				<span class="menu"><i class="icon-menu"></i></span>
+			</div>
+		</header>
+
+		<div class="page-structure">
+
+			<div class="base">
+
+				<div class="right-background"></div>
+				<section class="right">
+				
+					<a href="#" class="compose">افزودن رویداد</a>
+					<div class="cal-groups">
+						<div class="cal-groups-group">
+							<div href="#">
+								<div class="color c_deactive">
+									<span class="txt BLUE"></span>
+									<div class="colors">
+										<div class="BLUE" val="blue"><span>آبی</span></div>
+										<div class="GREEN" val="green"><span>سبز</span></div>
+										<div class="RED" val="red"><span>قرمز</span></div>
+										<div class="ORANGE" val="orange"><span>نارنجی</span></div>
+										<div class="VIOLET" val="violet"><span>بنفش</span></div>
+										<div class="VIOLET2" val="violet2"><span>بنفش پررنگ</span></div>
+									</div>
+								</div>					
+							پیش‌فرض</div>
+							<div id="11">
+								<div class="color">
+									<span class="txt GREEN"></span>
+									<div class="colors">
+										<div class="BLUE" val="blue"><span>آبی</span></div>
+										<div class="GREEN" val="green"><span>سبز</span></div>
+										<div class="RED" val="red"><span>قرمز</span></div>
+										<div class="ORANGE" val="orange"><span>نارنجی</span></div>
+										<div class="VIOLET" val="violet"><span>بنفش</span></div>
+										<div class="VIOLET2" val="violet2"><span>بنفش پررنگ</span></div>
+									</div>
+								</div>	
+								<span class="c_title">کار</span>		
+								<div class="edit editCalendarGroup" title="ویرایش"><i class="icon-pencil"></i></div>
+								<div class="delete deleteCalendarGroup" title="حذف این گروه"><i class="icon-cross"></i></div>
+							</div>
+							<div id="223">
+								<div class="color">
+									<span class="txt RED"></span>
+									<div class="colors">
+										<div class="BLUE" val="blue"><span>آبی</span></div>
+										<div class="GREEN" val="green"><span>سبز</span></div>
+										<div class="RED" val="red"><span>قرمز</span></div>
+										<div class="ORANGE" val="orange"><span>نارنجی</span></div>
+										<div class="VIOLET" val="violet"><span>بنفش</span></div>
+										<div class="VIOLET2" val="violet2"><span>بنفش پررنگ</span></div>
+									</div>
+								</div>									
+								<span class="c_title">سفر</span>
+								<div class="edit editCalendarGroup" title="ویرایش"><i class="icon-pencil"></i></div>
+								<div class="delete deleteCalendarGroup" title="حذف این گروه"><i class="icon-cross"></i></div>								
+							</div>
+						</div>
+						<div class="addCalendarGroup"><input type="text" placeholder="افزودن گروه"><i class="icon-plus add"></i></div>
+					</div>
+
+				</section>
+
+				<section class="left">
+					<div class="cala_form">
+					
+						<div class="group cala_title">
+							<div class="cala_grid1">
+								<input type="text" placeholder="عنوان رویداد">
+							</div>
+						</div>
+						<div class="group">
+							<div class="cala_grid2">
+								<input type="text" placeholder="موقعیت">
+							</div>
+							<div class="cala_grid2">
+								<select>
+									<option>گروه: پیش‌فرض</option>
+									<option>کار</option>
+									<option>سفر</option>
+								</select>
+							</div>
+						</div>
+						<div class="group">
+							<div class="cala_grid2 group cala_start">
+								<div class="cala_grid2">
+									<span>آغاز</span>
+								</div>
+								<div class="cala_grid2">
+									<input type="text" value="23" placeholder="ساعت"><div>:</div><input type="text" value="06" placeholder="دقیقه">
+								</div>
+							</div>
+							<div class="cala_grid2 group cala_date">
+								<div class="cala_grid2">
+									<input type="text" value="1393/6/15" placeholder="تاریخ">
+								</div>
+								<div class="cala_grid2">
+									<div class="checkboxes">
+										<input type="checkbox" name="wholeDay" id="wholeDay">
+										<label for="wholeDay">تمام روز</label>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="group cala_duration">
+							<div class="cala_grid2 group cala_start">
+								<div class="cala_grid2">
+									<span>به مدت</span>
+								</div>
+								<div class="cala_grid2">
+									<input type="text" placeholder="ساعت"><div>:</div><input type="text" placeholder="دقیقه">
+								</div>
+							</div>
+							<div class="cala_grid2 group cala_date">
+								<div class="cala_grid1">
+									<div class="checkboxes">
+										<input type="checkbox" name="repeating" id="repeating">
+										<label for="repeating">تکرارشونده</label>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="group cala_repeating">
+						
+							<div class="group cala_repeat">
+								<div class="cala_grid4">
+									<span class="cala_repeat_title">تکرار</span>
+								</div>
+								<div class="cala_grid4">
+									<div class="checkboxes">
+										<input type="checkbox" name="repeat_until_endless" id="repeat_until_endless">
+										<label for="repeat_until_endless">بی‌انتها</label>
+									</div>
+								</div>
+								<div class="cala_grid4">
+									<span>
+										<input type="text"> بار									
+									</span>
+								</div>
+								<div class="cala_grid4">
+									<div class="checkboxes">
+										<input type="checkbox" name="customRepeat" id="customRepeat">
+										<label for="customRepeat">تنظیم</label>
+									</div>
+								</div>
+							</div>
+							<div class="group cala_customRepeat">
+								<div class="cala_grid2">
+									<span class="cal_customRepeat_title">تا</span>
+									<div class="cal_customRepeat_input">
+										<div class="cal_customRepeat_input_r"><input type="text" placeholder="دقیقه"><div>:</div><input type="text" placeholder="ساعت"></div>
+										<div class="cal_customRepeat_input_l"><input type="text" value="1393/6/15" placeholder="تاریخ"></div>
+									</div>
+								</div>
+							</div>
+							<div class="group cala_custom_options">
+								<div class="cala_grid4">
+									<div class="checkboxes">
+										<input type="radio" name="every" id="everyDay">
+										<label for="everyDay">هر روز</label>
+									</div>
+								</div>
+								<div class="cala_grid4">
+									<div class="checkboxes">
+										<input type="radio" name="every" id="everyWeek">
+										<label for="everyWeek">هر هفته</label>
+									</div>
+								</div>
+								<div class="cala_grid4">
+									<div class="checkboxes">
+										<input type="radio" name="every" id="everyMonth">
+										<label for="everyMonth">هر ماه</label>
+									</div>
+								</div>
+								<div class="cala_grid4">
+									<div class="checkboxes">
+										<input type="radio" name="every" id="custom" value="custom">
+										<label for="custom">تنظیم</label>
+									</div>
+								</div>
+							</div>
+							<div class="group cala_repeating_custom">
+								<div class="cala_grid4">
+									<span>
+									هر
+									<input type="text">
+									روز
+									</span>
+								</div>
+								<div class="cala_grid4">
+									<span>
+									هر
+									<input type="text">
+									هفته
+									</span>
+								</div>
+								<div class="cala_grid4">
+									<span>
+									هر
+									<input type="text">
+									ماه
+									</span>
+								</div>							
+							</div>
+							
+						</div>
+						<div class="group cala_reminder">
+							<span class="cala_reminder_title">یادآوری پس از</span>
+							<select name="reminder">
+								<optgroup label="دقیقه">
+									<option value="5" selected="selected">5 دقیقه</option>
+									<option value="15">15 دقیقه</option>
+									<option value="15">30 دقیقه</option>
+									<option value="15">45 دقیقه</option>
+								</optgroup>
+								
+								<optgroup label="ساعت">
+									<option value="60">1 ساعت</option>
+									<option value="120">2 ساعت</option>
+									<option value="240">4 ساعت</option>
+									<option value="480">8 ساعت</option>
+									<option value="720">12 ساعت</option>
+								</optgroup>
+								
+								<optgroup label="روز">
+									<option value="1440">1 روز</option>
+									<option value="2880">2 روز</option>
+									<option value="5760">4 روز</option>
+									<option value="8640">6 روز</option>
+								</optgroup>
+								
+								<optgroup label="هفته">
+									<option value="10080">1 هفته</option>
+									<option value="20160">2 هفته</option>
+									<option value="30240">3 هفته</option>
+									<option value="40320">4 هفته</option>
+								</optgroup>
+							</select>
+							<span>با</span>
+							<div class="checkboxes">
+								<input type="checkbox" name="reminder_email" id="reminder_email" checked>
+								<label for="reminder_email">ایمیل</label>
+							</div>
+							<div class="checkboxes">
+								<input type="checkbox" name="reminder_sms" id="reminder_sms">
+								<label for="reminder_sms">پیامک</label>
+							</div>
+						</div>
+						
+						<div class="group cala_send">
+							<div>
+								<a href="calendar.html">بازگشت به تقویم</a>
+								<input type="submit" value="ذخیره">
+							</div>
+						</div>
+
+					</div>
+				</section>
+
+			</div>
+
+			<div class="sidebar-bg"></div>
+			<div class="sidebar">
+				<div class="search">
+					<input type="text" placeholder="جستجو">
+					<a href="#" class="ico-search"><i class="icon-search"></i></a>
+				</div>
+				<div class="links">
+					<a href="inbox.html"><i class="icon-mail"></i>ایمیل</a>
+					<a href="inbox.html"><i class="icon-grid-2"></i>پیشخوان</a>
+					<a href="calendar.html"><i class="icon-clock"></i>تقویم</a>
+					<a href="notes.html"><i class="icon-paper"></i>یادداشت‌ها</a>
+					<a href="settings.common.html"><i class="icon-head"></i>ویرایش مشخصات</a>
+					<a href="settings.html"><i class="icon-cog"></i>تنظیمات</a>
+					<a href="main/index.html" class="logout"><i class="icon-esc"></i>برون‌رفت</a>
+				</div>
+			</div>
+
+		</div>
+
+		<script type="text/javascript" src="js/def.js"></script>
+		<script type="text/javascript" src="js/calendar.js"></script>
+		<script type="text/javascript" src="js/calendar.add.js"></script>		
+	</body>
+</html>

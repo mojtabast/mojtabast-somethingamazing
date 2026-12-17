@@ -1,0 +1,556 @@
+<!DOCTYPE html> 
+<html>
+	<head>
+		<title>Gallery - Mahnaz Afashar</title>
+		<meta charset="UTF-8">
+		<link rel="stylesheet" type="text/css" href="css/gallery.css">
+	</head>
+	<body>		
+		<section class="gallery-body">
+			<header class="header group">
+				<a href="#" class="logo">Mahnaz Afshar</a>
+				<ul>
+					<li><a href="#">News</a></li>
+					<li><a href="#" class="thisPage">Pictures</a></li>
+					<li><a href="#">Videos</a></li>
+					<li><a href="#">Fans</a></li>
+					<li><a href="#" class="menu">
+							<i class="icon-grid m_ico1"></i>
+							<i class="icon-cross m_ico2"></i>
+						</a>
+					</li>
+				</ul>
+				
+			</header>
+			<div class="more group">
+				<a href="#"><i class="icon-user"></i>About</a>
+				<a href="#">Contact</a>
+		
+				<ul>
+					<li><a href="#" class="fb"><i class="icon-facebook"></i>Facebook</a></li>
+					<li><a href="#" class="twitter"><i class="icon-twitter"></i> Twitter</a></li>
+					<li><a href="#" class="instagram"><i class="icon-instagram"></i> Instagram</a></li>
+					<li><a href="#" class="youtube"><i class="icon-youtube"></i> Youtube</a></li>
+				</ul>
+			</div>
+			<div class="galleries-grid group">
+				<a href="#" class="galleries">
+					<img src="img/gallery/fans.jpg">
+					<div>
+						<span class="center">Fans</span>
+					</div>
+				</a>
+				<a href="#" class="galleries">
+					<img src="img/gallery/appearances.jpg">
+					<div>
+						<span class="center">Appearances</span>
+					</div>						
+				</a>
+				<a href="#" class="galleries">
+					<img src="img/gallery/charity.jpg">
+					<div>
+						<span class="center">Charity</span>
+					</div>					
+				</a>
+				<a href="#" class="galleries">
+					<img src="img/gallery/behind.jpg">
+					<div>
+						<span class="center">Behind <br/>The<br/> Scenes</span>
+					</div>					
+				</a>
+
+			</div>
+			
+			<div class="gallery-photos">							
+				<div id="gallery-photos-container" class="hide_gpc"></div>
+			</div>
+			
+			<div class="loader"><div class="loading"></div></div>
+		</section>
+		<script src="js/imagesloaded.pkgd.min.js"></script>
+		<script src="js/masonry.pkgd.min.js"></script>
+		<script type="text/javascript">
+		
+		function addEvent(elm, evt, fn, capture) {
+
+			// capture is optional. true is needed for blur event
+			
+			if(capture != true){
+				capture = false;
+			}
+			
+			elm.addEventListener(evt, fn, capture);
+			
+		}
+		function matches(elm, selectors, nodeORselector) {
+
+			if(nodeORselector != 'node'){
+				var possibles = document.querySelectorAll(selectors);
+				var i = possibles.length;
+			}
+
+			if( nodeORselector == 'node' ){
+				if( elm === selectors){
+				
+					return true;
+				}
+			}
+			
+			while (i) {
+				
+				i -= 1;
+				
+				
+				if (elm === possibles[i]) {
+					return true;
+				}
+				
+			}
+			
+		}
+		function getAncestors(elm) {
+
+			var bucket = [];
+			
+			do {
+			
+				bucket[bucket.length] = elm;
+				elm = elm.parentNode;
+				
+			} while (elm);
+			
+			return bucket;
+		}
+		function liveWrapper(selector, method, node) {
+
+			return function (e) {
+				var target = e.target,
+					ancestors = getAncestors(target),
+					i = 0,
+					l = ancestors.length,
+					elem;		
+				while (i < l) {
+					elem = ancestors[i];				
+					if (matches(elem, selector, node)) {
+						method.call(elem, e);
+						break;
+					}
+					i += 1;
+				}
+			};
+		}
+		function live(evt, items, fn, capture, node) {
+
+			var callback2 = liveWrapper(items, fn, node);
+			addEvent(document, evt, callback2, capture);
+			
+
+		}
+		
+		function findPosition(obj) {
+
+			var curleft = 0;
+			var curtop = 0;
+			if (obj.offsetParent) {
+				do {
+					  curleft += obj.offsetLeft;
+					  curtop += obj.offsetTop;
+				} while (obj = obj.offsetParent);
+			}
+			
+			return [curtop, curleft];
+		}		
+
+		// source: http://jsfiddle.net/DruwJ/1/
+		window.smoothScrollTo = (function () {
+		  var timer, start, factor;
+		  
+		  return function (target, duration) {
+			var offset = window.pageYOffset,
+				delta  = target - window.pageYOffset; // Y-offset difference
+			duration = duration || 1000;              // default 1 sec animation
+			start = Date.now();                       // get start time
+			factor = 0;
+			
+			if( timer ) {
+			  clearInterval(timer); // stop any running animations
+			}
+			
+			function step() {
+			  var y;
+			  factor = (Date.now() - start) / duration; // get interpolation factor
+			  if( factor >= 1 ) {
+				clearInterval(timer); // stop animation
+				factor = 1;           // clip to max 1.0
+			  } 
+			  y = factor * delta + offset;
+			  window.scrollBy(0, y - window.pageYOffset);
+			}
+			
+			timer = setInterval(step, 10);
+			return timer;
+		  };
+		}());
+		
+		function openMenu(){
+			if(document.querySelector(".menu").classList.contains('menuOpen')){
+				document.querySelector('.menuArrow').parentNode.removeChild(document.querySelector('.menuArrow'))
+			}
+			else{
+				var span = document.createElement('span');
+				span.className = "menuArrow";
+				document.querySelector('header').appendChild(span);			
+			}
+			document.querySelector(".menu").classList.toggle('menuOpen');
+			document.querySelector(".more").classList.toggle('moreOpen');
+		}
+		
+		document.querySelector(".menu").onclick = function(){
+			openMenu();
+			
+			return false;
+		}
+		
+		var container = document.querySelector('#gallery-photos-container');
+		var msnry = new Masonry( container, {"itemSelector": ".photo"} );		
+		
+		var imgs = [
+			{img: 'img/gallery/1/1.jpg', title: 'This is Test', date: '7/05/2014', id: '0'},
+			{img: 'img/gallery/1/2.jpg', title: 'Test Test', date: '7/05/2014', id: '1'},
+			{img: 'img/gallery/1/3.jpg', title: 'Test', date: '7/05/2014', id: '2'},
+			{img: 'img/gallery/1/4.jpg', title: 'Mahnaz', date: '7/05/2014', id: '3'},
+			{img: 'img/gallery/1/5.png', title: 'Test', date: '7/05/2014', id: '4'},
+			{img: 'img/gallery/1/6.jpg', title: 'Thisis a test', date: '7/05/2014', id: '5'},
+			{img: 'img/gallery/1/7.jpg', title: 'Title', date: '7/05/2014', id: '6'},
+			{img: 'img/gallery/1/8.jpg', title: 'Image Title', date: '7/05/2014', id: '7'},
+			{img: 'img/gallery/1/9.jpg', title: 'Test', date: '7/05/2014', id: '8'},
+			{img: 'img/gallery/1/10.jpg', title: 'Mahnaz', date: '7/05/2014', id: '9'},
+			{img: 'img/gallery/1/11.png', title: 'Afshar', date: '7/05/2014', id: '10'},
+			{img: 'img/gallery/1/12.png', title: 'Mahnaz Afshar', date: '7/05/2014', id: '11'},
+			{img: 'img/gallery/1/13.png', title: 'Mahnaz Afshar', date: '7/05/2014', id: '12'},
+			{img: 'img/gallery/1/14.png', title: 'Afshar', date: '7/05/2014', id: '13'},
+			{img: 'img/gallery/1/15.png', title: 'Mahnaz', date: '7/05/2014', id: '14'},
+			{img: 'img/gallery/1/16.jpg', title: 'Mahnaz Afshar', date: '7/05/2014', id: '15'},
+			{img: 'img/gallery/1/17.jpg', title: 'Mahnaz Afshar photo', date: '7/05/2014', id: '16'},
+			{img: 'img/gallery/1/18.jpeg', title: 'Mahnaz Afshar photo', date: '7/05/2014', id: '17'},
+			{img: 'img/gallery/1/19.jpg', title: 'Mahnaz Afshar photo', date: '7/05/2014', id: '18'},
+			{img: 'img/gallery/1/20.jpeg', title: 'Mahnaz Afshar photo', date: '7/05/2014', id: '19'},
+			{img: 'img/gallery/1/21.png', title: 'Mahnaz Afshar picture', date: '7/05/2014', id: '20'}
+		];
+
+		function makeIMG(info,options){
+		
+			var element = document.createElement('a');
+			element.href = '#';
+			element.className = 'photo';
+			element.id = info['id'];
+			var content = '<img src="'+info['img']+'"><div class="photo-details"><div class="photo-details-date">'+info['date']+'</div><div class="photo-details-title">'+info['title']+'</div></div>';
+			element.innerHTML = content;
+			document.querySelector('#gallery-photos-container').appendChild(element);
+			
+			if( options == 'masonry'){
+				msnry.appended( element );
+				imagesLoaded( element, function() {
+				  msnry.layout();
+				});	
+			}
+		}
+		
+		function images(){
+			//TODO:  پنجاه تا عکس آخر گرفته می‌شه تو اولین در خواست٬ تو درخواست‌های بعدی هم پنجاه‌تا پنجاه‌تا میگیریم.
+			pointer = 0;
+			var count = imgs.length;
+			var get = pointer+9;
+			
+			if( get > count ){
+				var get = pointer + (count-pointer);
+			}
+
+			for(pointer; pointer < get; pointer++){
+				var img = imgs[pointer];
+				makeIMG(img,'masonry');
+			}
+		}
+
+		images();
+		
+		function showJumpToTop(){
+		
+			var loader = document.querySelector('.loader');
+			loader.innerHTML = '';
+			
+			var jump = document.createElement('i');
+			jump.className = 'icon-arrow-up jumpToTop';			
+			
+			loader.appendChild(jump);
+		}		
+		
+		function loadonscroll(){
+		
+			scrollBtm = (document.body.scrollTop) + (window.innerHeight) ; // Bottom  
+			ElementPosition = findPosition(document.querySelector(".loader"))[0];
+			if(scrollBtm >= ElementPosition ){
+
+				var count = imgs.length;
+				var get = pointer+9;
+				
+				
+				if( pointer == count){
+					showJumpToTop();
+				}
+				
+				if( get > count ){
+					var get = pointer + (count-pointer);
+				}
+				
+				for(pointer; pointer< imgs.length; pointer++){	
+				
+					makeIMG(imgs[pointer],'masonry');
+
+				}
+				
+			}
+		}
+		
+		live('click', '.jumpToTop', function(){
+			smoothScrollTo(0,500)
+		});
+
+		
+		
+		
+		// Photo Viewer
+		
+(function(window){
+	
+	function photoViewer(element){
+		this.element = element;
+		this.photoID = element.getAttribute('id');
+		this.photosList = document.querySelectorAll('.photo');
+		this.gallery = document.querySelector('.gallery-photos');
+		this._events();
+		this.count = imgs.length;
+	}
+	
+	photoViewer.prototype.slider = function(){
+		
+		var makeContainer = document.createElement('div');
+		makeContainer.className = 'photoViewer-container';
+		
+		var makeViewer = document.createElement('div');
+		makeViewer.className = 'photoViewer';
+		makeContainer.appendChild(makeViewer);
+
+		this.makeViewerImage = document.createElement('div');
+		this.makeViewerImage.className = 'photoViewer-image';
+		makeViewer.appendChild(this.makeViewerImage);
+		
+		this.createPreviousBTN();
+
+		var makeImage = document.createElement('div');
+		makeImage.className = 'photoViewer-image-content';
+		makeImage.innerHTML = '<div class="photoViewer-image-info">'+
+								'<div class="photoViewer-image-image"><img src="img/gallery/1/3.jpg" id="2"></div>'+
+								'<div class="photoViewer-image-title">'+
+									'This is a title <span class="photoViewer-image-date">2014/29/9</span>'+
+								'</div>'+
+							'</div>';
+		this.makeViewerImage.appendChild(makeImage);
+	
+		this.createNextBTN();
+		
+		this.gallery.appendChild(makeContainer);	
+		return this;
+	}
+	
+	photoViewer.prototype.next = function(){
+		
+		var nextID = parseInt(this.photoID)+1;
+		
+		if( nextID <= this.count ){
+
+			return imgs[nextID];
+		}
+
+	}
+
+	photoViewer.prototype.previous = function(){
+		
+		var previousID = parseInt(this.photoID)-1;
+		
+		if( previousID >= 0 ){
+
+			return imgs[previousID];
+		}
+
+	}
+	
+	photoViewer.prototype.createPreviousBTN = function(){
+		var previousIMG = this.previous();
+		var makePrevious = document.createElement('div');
+		makePrevious.className = 'photoViewer-image-previous';
+		if(previousIMG){
+			makePrevious.innerHTML = '<span><img src="'+previousIMG.img+'" id="'+previousIMG.id+'"></span>';
+		}
+		this.makeViewerImage.appendChild(makePrevious);		
+	};
+
+	photoViewer.prototype.createNextBTN = function(){
+		var nextIMG = this.next();
+		var makeNext = document.createElement('div');
+		makeNext.className = 'photoViewer-image-next';
+		if(nextIMG){
+			makeNext.innerHTML = '<span><img src="'+nextIMG.img+'" id="'+nextIMG.id+'"></span>';
+		}
+		this.makeViewerImage.appendChild(makeNext);			
+	};
+	
+	photoViewer.prototype.updatePreviousBTN = function(){
+		previousIMG = this.previous();
+
+		if( previousIMG ){
+			document.querySelector('.photoViewer-image-previous').innerHTML = '<span><img src="'+previousIMG.img+'" id="'+previousIMG.id+'"></span>';
+		}
+		else{
+		
+		}	document.querySelector('.photoViewer-image-previous').innerHTML = '';
+	};
+
+	photoViewer.prototype.updateNextBTN = function(){
+		nextIMG = this.next();
+		if( nextIMG ){
+			document.querySelector('.photoViewer-image-next').innerHTML = '<span><img src="'+nextIMG.img+'" id="'+nextIMG.id+'"></span>';
+		}
+		else{
+			document.querySelector('.photoViewer-image-next').innerHTML = '';
+		}
+	};
+	photoViewer.prototype.scroll = function(){
+		var container = document.querySelector('.photoViewer-container');
+		var pos = findPosition(container);
+		var Y = pos[0]-73;
+		smoothScrollTo(Y,300);
+	}
+	photoViewer.prototype.update = function(type){
+		if( type == 'next' ){
+			var img = this.next();
+			this.photoID = parseInt(this.photoID)+1;
+		}
+		else{
+			var img = this.previous();
+			this.photoID = parseInt(this.photoID)-1;
+		}
+		
+		this.scroll();
+		// update image
+		document.querySelector('.photoViewer-image-image img').setAttribute('src',img.img);
+		document.querySelector('.photoViewer-image-image img').setAttribute('id',img.id);
+		
+		// update buttons
+		this.updatePreviousBTN();
+		this.updateNextBTN();
+	}
+	
+	photoViewer.prototype._events = function(){
+		var self = this;
+		live('click', '.photoViewer-image-next', function(){
+			self.update('next');
+		});
+		live('click', '.photoViewer-image-previous', function(){
+			self.update('previuos');
+		});
+	}
+	window.photoViewer = photoViewer;
+	
+})(window);
+
+	new photoViewer( document.querySelector(".photo") ).slider();
+		function makeImageViewer(el){
+		
+			var id = el.getAttribute('id');
+			
+			var photos = document.querySelectorAll('.photo');
+			
+			for(var p=0; p< photos.length; p++ ){
+			
+				var photo = photos[p];
+				photo.classList.remove('opacity5');
+				
+				if( photo.getAttribute('id') != id ){
+					photo.classList.add('opacity5');
+				}
+			}
+			
+			document.querySelector('#gallery-photos-container').classList.add('hide_gpc');
+			
+			setTimeout(function(){
+				document.querySelector('#gallery-photos-container').style.display = 'none';
+			},1600);
+			
+			// create image viewer
+			
+			var viewer = docuument.createElement('div');
+			viewer.className = 'viewerFirstInit';
+			
+			var gp = document.querySelector('.gallery-photos');
+			
+
+		}
+			/*	<div class="photoViewer-container">
+					<div class="photoViewer">
+						<div class="photoViewer-image">
+							<div class="photoViewer-image-previous">
+								<span><img src="img/gallery/1/1.jpg"></span>
+							</div>
+							<div class="photoViewer-image-content">
+								<div class="photoViewer-image-info">
+									<img src="img/gallery/1/3.jpg" id="2">
+									<div class="photoViewer-image-title">
+										This is a title <span class="photoViewer-image-date">2014/29/9</span>
+									</div>
+								</div>
+							</div>
+							<div class="photoViewer-image-next">
+								<span><img src="img/gallery/1/2.jpg"></span>
+							</div>							
+						</div>
+					</div>
+				</div>
+			*/
+		
+		function ImageViewerSliderButtons(type){
+			
+			var id = document.querySelector('.photoViewer-image-info img').getAttribute('id');			
+			var count = imgs.length;
+			if(type == 'previous'){
+				//if(){
+				//	var pointer = count-1;
+				//}
+			}
+		}
+		
+		live('click', '.photo', function(e){
+			makeImageViewer(this);
+			e.preventDefault();
+		});
+
+		
+		function fixedHeader(){
+		
+			if(document.body.scrollTop > 60){
+				document.querySelector(".header").classList.add('fixedHeader');
+				document.querySelector(".more").classList.add('fixedMore');
+			}
+			else{
+				document.querySelector(".header").classList.remove('fixedHeader');
+				document.querySelector(".more").classList.remove('fixedMore');
+			}
+		}
+		
+		window.onscroll = function(){
+			loadonscroll();
+			fixedHeader();
+		}	
+		</script>
+	</body>
+</html>

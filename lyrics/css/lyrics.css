@@ -1,0 +1,456 @@
+.lyrics-head{
+	width: 100%;
+	height: 60%;
+	position: relative;
+}
+.lyrics-head nav{
+	display: block;
+	width: 97%;
+	padding: 1.5%;
+	position: relative;
+	z-index: 1374;
+	background: -webkit-linear-gradient(rgba(0, 0, 0, 1),transparent);
+	background: -moz-linear-gradient(rgba(0, 0, 0, 1),transparent);
+	background: -o-linear-gradient(rgba(0, 0, 0, 1),transparent);
+	background: linear-gradient(rgba(0, 0, 0, 1),transparent);
+	overflow: hidden;
+}
+.lyrics-head nav .logo{
+    float: right;
+    font: 2rem/1.7rem yekan;
+    display: block;
+    color: #fff;
+}
+.lyrics-head nav ul{
+    list-style: none;
+    float: left;
+	margin: 0;
+}
+.lyrics-head nav ul li{
+    float: right;
+    margin-right: 1rem;
+}
+.lyrics-head nav ul li a{
+    font: 1.4rem yekan;
+    color: #fff;
+}
+.lyrics-head nav .backTohome{
+	color: #fff;
+}
+.lyrics-head nav .backTohome span{
+	display: inline-block;
+}
+.lyrics-head nav .backTohome i{
+	vertical-align: sub;
+	margin-left: 0.3rem;
+	display: inline-block;
+}
+.lyrics-head nav .backTohome:hover{
+	color: #fff;
+}
+.lyrics-head nav .backTohome:hover i{
+	-webkit-animation: backTohome 0.5s infinite alternate;
+	animation: backTohome 0.5s infinite alternate;
+}
+.lyrics-head nav ul li a:hover{
+    color: #fff;
+}
+.lyrics-head nav .register-btn{
+	background: #00B37A;
+	padding: 0.2rem 1rem;
+	border-radius: 0.2rem;
+	color: #fff;
+}
+.lyrics-head nav .register-btn:hover{
+	background: #009B69;
+	color: #eee;
+}
+.l-musics{
+	position: absolute;
+	width: 100%;
+	height: 100%;
+	top: 0;
+	bottom: 0;
+}
+.l-right,.l-left{
+	width: 30%;
+	height: 100%;
+	float: right;
+}
+.l-rl-music{
+	width: 33%;
+	height: 33%;
+	background-size: cover;
+	background-position: 50% 50%;
+	display: block;
+	float: right;
+	position: relative;
+}
+.l-rl-music:nth-child(3n+3){
+	width: 34%;
+}
+.l-rl-music:nth-child(n+7){
+	height: 34%;
+}
+.l-rl-music .bg{
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	display: block;
+	background: rgba(0,0,0,0.8);
+	-webkit-transition: all 0.5s;
+	transition: all 0.5s;
+}
+.l-rl-music:hover .bg{
+	background: rgba(0,0,0,0.0);
+}
+.l-center{
+	width: 40%;
+	height: 100%;
+	float: right;
+}
+.l-c-music{
+	width: 100%;
+	height: 100%;
+	background-size: cover;
+	background-position: 50% 50%;
+	display: block;
+}
+.l-title{
+	width: 100%;
+	padding: 1rem 0;
+	font: 2rem yekan;
+	text-align: center;
+	background: #eee;
+	border-bottom: 1px solid #e7e7e7;
+	position: relative;
+	margin: 0;
+}
+.l-title:before{
+	position: absolute;
+	border-bottom: 1.2rem solid rgba(255,255,255,0.2);
+	border-left: 1.2rem solid transparent;
+	border-right: 1.2rem solid transparent;
+	border-top: 1.2rem solid transparent;
+	top: 0;
+	left: 50%;
+	-webkit-transform: translate(-50%,-100%);
+	transform: translateX(-50%,-100%);
+	content: '';
+}
+.l-title:after{
+	position: absolute;
+	border-bottom: 1rem solid #eee;
+	border-left: 1rem solid transparent;
+	border-right: 1rem solid transparent;
+	border-top: 1rem solid transparent;
+	top: 0;
+	left: 50%;
+	-webkit-transform: translate(-50%,-100%);
+	transform: translateX(-50%,-100%);
+	content: '';
+}
+.lyrics{
+	width: 100%;
+	margin-top: 1.5rem;
+}
+.lyrics .right{
+	width: 30%;
+	float: right;
+}
+.l-menu{
+	width: 90%;
+	padding: 0 5%;
+}
+.l-m-cover{
+	display: block;
+	width: 100%;
+}
+.l-m-cover img{
+	width: 100%;
+	height: auto;
+}
+.l-m-share{
+	width: 100%;
+	margin-top: 1rem;
+	text-align: center;
+}
+.l-m-share a{
+	color: #333;
+	font-size: 2rem;
+	margin-left: 0.5rem;
+}
+.l-m-share a:hover{
+	color: #00B37A;
+}
+.l-m-share a:first-child{
+	margin-left: 0;
+}
+.l-menu .saveForLater{
+	display: block;
+	text-align: center;
+	background: #eee;
+	width: 7.5rem;
+	margin: 0.5rem auto 1rem auto;
+	color: #333;
+	font: 1rem yekan;
+	padding: 0.3rem 0;
+	
+}
+.l-menu .author{
+	display: block;
+	text-align: center;
+	font: 1rem yekan;
+	margin-top: 0.5rem;
+	opacity: 1;
+	color: #999;
+}
+.l-menu .author:hover{
+	opacity: 1;
+}
+.l-menu .author .sender{
+	display: block;
+}
+.l-menu .author .lyrics-other{
+	display: block;
+}
+.l-menu .author a{
+	display: inline-block;
+	font: 1rem yekan;
+	margin-top: 0.5rem;
+	color: #777;
+}
+.l-menu .author a>img{
+	width: 3.5rem;
+	height: 3.5rem;
+	border-radius: 100%;
+	vertical-align: middle;
+	border: 2px solid transparent;
+}
+.l-menu .author a:hover{
+	color: #00B37A;
+}
+.l-menu .author a:hover img{
+	border: 2px solid #00B37A;
+}
+.l-menu .author .lyrics-contributer{
+	position: relative;
+	background: #f5f5f5;
+	margin-top: 1rem;
+	border-radius: 3px;
+	padding: 0.6rem;
+	text-align: right;
+	opacity: 0;
+}
+.l-menu .author .lyrics-contributer.open{
+	opacity: 1;
+}
+.l-menu .author .lyrics-contributer:before{
+	position: absolute;
+	left: 50%;
+	top: -0.85rem;
+	border-bottom: 1rem solid #f5f5f5;
+	border-right: 1rem solid transparent;
+	border-left: 1rem solid transparent;
+	-webkit-transform: translateX(-50%);
+	content: '';
+}
+.l-menu .author .lyrics-contributer a{
+	display: block;
+	-webkit-transition: -webkit-transform 1s,opacity 1s;
+	transition: transform 1s,opacity 1s;
+	-webkit-transform: translateX(-20%);
+	transform: translateX(-20%);
+	opacity: 0;
+}
+.l-menu .author .lyrics-contributer a:nth-child(1){-webkit-transition-delay: 0.1s;transition-delay: 0.1s;}
+.l-menu .author .lyrics-contributer a:nth-child(2){-webkit-transition-delay: 0.2s;transition-delay: 0.2s;}
+.l-menu .author .lyrics-contributer a:nth-child(3){-webkit-transition-delay: 0.3s;transition-delay: 0.3s;}
+.l-menu .author .lyrics-contributer a:nth-child(4){-webkit-transition-delay: 0.4s;transition-delay: 0.4s;}
+.l-menu .author .lyrics-contributer a:nth-child(5){-webkit-transition-delay: 0.5s;transition-delay: 0.5s;}
+.l-menu .author .lyrics-contributer a:nth-child(6){-webkit-transition-delay: 0.6s;transition-delay: 0.6s;}
+.l-menu .author .lyrics-contributer a:nth-child(7){-webkit-transition-delay: 0.7s;transition-delay: 0.7s;}
+.l-menu .author .lyrics-contributer a:nth-child(8){-webkit-transition-delay: 0.8s;transition-delay: 0.8s;}
+.l-menu .author .lyrics-contributer a:nth-child(9){-webkit-transition-delay: 0.9s;transition-delay: 0.9s;}
+.l-menu .author .lyrics-contributer a:nth-child(10){-webkit-transition-delay: 1s;transition-delay: 1s;}
+.l-menu .author .lyrics-contributer.open a{
+	-webkit-transform: translateX(0%);
+	transform: translateX(0%);
+	opacity: 1;
+}
+.lyrics .center{
+	width: 48%;
+	float: right;
+	margin: 0 1%;
+}
+.selection{
+	position: relative;
+	display: inline;
+	z-index: 1374;
+	background: #00B37A;
+	color: #fff;
+	-webkit-touch-callout: none;
+	-webkit-user-select: none;
+	-khtml-user-select: none;
+	-moz-user-select: none;
+	-ms-user-select: none;
+	user-select: none;
+}
+.selection .share{
+	position: absolute;
+	min-width: 4.3rem;
+	top: 0;
+	right: 0;
+	background: #F2F2F2;
+	-webkit-transform: translateY(-100%);
+	transform: translateY(-100%);
+	box-shadow: 2px 0px 5px -1px rgba(0, 0, 0, 0.2);
+	z-index: 1374;
+}
+.selection .share:before{
+	border-right: 0.4rem solid transparent;
+	border-left: 0.4rem solid transparent;
+	border-bottom: 0rem solid transparent;
+	border-top: 0.4rem solid #F2F2F2;
+	position: absolute;
+	bottom: 0;
+	left: 50%;
+	content: '';
+	-webkit-transform: translate(-50%,100%);
+	transform: translate(-50%,100%);
+}
+.selection .share a{
+	display: block;
+	padding: 0.5rem;
+	float: right;
+	-webkit-touch-callout: none;
+	-webkit-user-select: none;
+	-khtml-user-select: none;
+	-moz-user-select: none;
+	-ms-user-select: none;
+	user-select: none;
+}
+.selection .share a:hover{
+	background: #E9E9E9;
+	box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.07);
+}
+.selection .share .icon-facebook{
+	color: #2558F7;
+}
+.selection .share .icon-twitter{
+	color: #00C4E9;
+}
+.selection .share span{
+	display: block;
+	padding: 0.5rem;
+	float: right;	
+}
+.selection .share span .icon-twitter{
+	color: #ccc;
+}
+.lyrics .left{
+	width: 20%;
+	float: right;
+}
+.l-singers{
+	display: block;
+	width: 95%;
+	margin-bottom: 1rem;
+}
+.l-singers .title{
+	font: 1.5rem yekan;
+	color: #333;
+	padding-bottom: 0.3rem;
+	margin-bottom: 1rem;
+	margin-bottom: 1rem;
+	border-bottom: 1px dashed #ccc;
+}
+.l-singers .title i{
+	vertical-align: middle;
+}
+.l-singer{
+	display: block;
+	vertical-align: middle;
+	font: 1.3rem yekan;
+	color: #555;
+	margin-bottom: 0.3rem;
+}
+.l-singer>img{
+	width: 3rem;
+	height: 3rem;
+	border-radius: 100%;
+	vertical-align: middle;
+	border: 2px solid transparent;
+}
+.l-singer:hover{
+	color: #00B37A;
+}
+.l-singer:hover img{
+	border: 2px solid #00B37A;
+}
+.lyrics .left .album{
+	position: relative;
+	width: 95%;
+	background-position: 100% auto;
+	background-position: 50% 50%;
+	border-radius: 0.2rem;
+	overflow: hidden;
+}
+.lyrics .left .album .content{
+	padding: 5% 0.5rem;
+	position: relative;
+	z-index: 1;
+}
+.lyrics .left .album .title{
+    font: 1.5rem yekan;
+    color: #333;
+	padding-bottom: 0.3rem;
+    margin-bottom: 1rem;
+    position: relative;
+	border-bottom: 1px dashed #ccc;
+}
+.lyrics .left .album .title>i{
+	vertical-align: sub;
+	margin-left: 0.3rem;
+}
+
+.lyrics .left .album .content ol {
+    counter-reset:li;
+    margin-left:0;
+    margin-top:0;
+    padding-left:0;
+	padding-right: 1.5rem;
+}
+.lyrics .left .album .content ol > li {
+    position:relative;
+
+    list-style:none;
+    margin-bottom: 0.5rem;
+}
+.lyrics .left .album .content ol > li:before {
+    content:counter(li) ".";
+    counter-increment:li; 
+    display: inline-block;
+	float: right;
+    color:#333;
+	font-family: yekan;
+}
+.lyrics .left .album .content ol a{
+    display: block;
+    font: 1.1rem yekan;
+    color: #555;
+}
+.lyrics .left .album .content .selected a{
+	color: #B80000;
+}
+.lyrics .left .album .content .selected a:hover{
+	color: #B80000;
+}
+.lyrics .left .album .content .selected:before{
+	color: #B80000;
+}
+.lyrics .left .album .content ol a:hover{
+    color: #00B37A;
+}

@@ -1,0 +1,103 @@
+.right .settings-links a{
+	font: 1rem yekan;
+	display: block;
+	position: relative;
+	padding: 0.3rem 0;
+	padding-right: 1.3rem;
+	color: #666;
+	-webkit-transition: all 0.5s;
+	transition: all 0.5s;
+}
+.right .settings-links a:hover{
+	color: #5DCA73;
+}
+.right .settings-links .selected{
+	padding-right:0;
+	color: #61D879;
+}
+.right .settings-links .selected:before{
+	display: inline-block;
+	font-family: 'icomoon';
+	vertical-align: sub;
+	margin-left: 0.35rem;
+	content: "\e000";
+}
+.setting{
+	width: 35rem;
+	margin:auto;
+	margin-bottom: 1rem;	
+}
+.setting-section{
+	margin-bottom: 1rem;
+	padding: 1rem;
+}
+.setting-section-title{
+	font: 1.4rem yekan;
+	margin-bottom: 1rem;
+}
+.setting-section-content{
+	overflow: hidden;
+}
+.settings{
+	display: table;
+	width: 100%;
+}
+.settings-row{
+	display: table-row;
+}
+.settings-col{
+	display: table-cell;
+	padding: 0.5rem 0;
+	font: 1.1rem mitra;
+}
+.settings-col:first-child{
+	width: 10rem;
+}
+.setting-input{
+	padding: 0.5rem 1rem;
+	outline: 0;
+	border: 1px solid #eee;
+	width: 21rem;
+}
+.setting-input:focus{
+	border: 1px solid #ddd;
+}
+.settings-buttons{
+	display: inline-block;
+	float: left;
+	clear: both;
+}
+.settings-send{
+	font: 1rem yekan;
+	background: #37B154;
+	color: #fff;
+	padding: 0.3rem 1rem;	
+	border: 0;
+	margin-right: 0.5rem;
+	cursor: pointer;
+}
+.settings-send:hover{
+	background: #28A245;
+}
+.setting-select{
+	padding: 0.5rem 1rem;
+	outline: 0;
+	border: 1px solid #eee;
+	width: 23rem;
+	font: 1rem mitra;
+}
+.settings .checkboxes{
+	display: inline-block;
+	width: auto;
+	margin-left: 0.5rem;
+}
+.setting-star{
+	font-size: 0.9rem;
+	vertical-align: top;
+}
+.s_w1{
+	width: 1rem;
+}
+.s_w10{
+	width: 10rem;
+}

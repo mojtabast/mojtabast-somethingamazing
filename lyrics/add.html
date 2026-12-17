@@ -1,0 +1,323 @@
+<html>
+    <head>
+        
+        <title> افزودن متن آهنگ </title>
+        
+        <meta http-equiv="content-type" content="text/html; charset=UTF-8">
+        
+        <link rel="stylesheet" type="text/css" href="style.css" />
+        
+    </head>	
+	<body>
+		<section class="add-first">
+			<div class="bg"></div>
+			<div class="content">
+				<nav class="group">
+					<a href="index.html" class="logo">لوگوی سایت</a>
+					<ul>
+						<li><a href="#">بلاگ</a></li>
+						<li><a href="#">تماس با ما</a></li>
+						<li><a href="register.html" class="register-btn">ورود</a></li>
+					</ul>
+				</nav>
+				
+				<div class="form group">
+				
+					<div class="right">
+						<div class="uploadCover">
+							<div class="center">
+								<span>آپلود کاور</span>
+								<div>کاور را به اینجا بکشید یا کلیک کنید</div>
+								<i class="icon-angle-double-up"></i>
+							</div>
+						</div>
+					</div>
+					
+					<div class="left">
+					
+						<div class="top group">
+							<input type="text" name="" class="input title" placeholder="عنوان آهنگ">
+							<div class="type">
+								<a href="#" class="one selected"><i class="icon-number st"></i>تک‌آهنگ</a>
+								<a href="#" class="two "><i class="icon-vynil"></i>آلبوم</a>
+							</div>
+						</div>
+						
+						<div class="middle group">
+							<textarea placeholder="متن آهنگ" rows="10"></textarea>
+							<div class="album">
+								<div class="add">
+									<input type="text" name="album" class="input title" placeholder="عنوان آلبوم" >
+									<a href="#" class="add-icon"><i class="icon-plus"></i></a>
+								</div>
+								<div class="result">
+									<div class="title">سرباز خدا <a href="#"><i class="icon-cross"></i></a></div>
+									<img src="img/albums/sadegh-sarbaze-khoda.jpg">
+								</div>
+								<div class="uploadAlbum">
+									<div class="sizes"></div>
+									<div class="center">
+										<span>آپلود کاور آلبوم</span>
+										<div>کاور را به اینجا بکشید یا کلیک کنید</div>
+										<i class="icon-angle-double-up"></i>
+									</div>
+								</div>
+							</div>
+						</div>
+
+						<div class="bottom group">
+							<div class="p-singers-name">
+								<input type="text" name="singer" class="input singers-name" placeholder="نام خواننده">
+								<a href="#" class="add-icon icon"><i class="icon-plus"></i></a>							
+<!-- 								<div class="singer">
+									<a href="#">
+									<img src="img/singers/sadegh.jpg">
+									<span>صادق</span>
+									</a>
+									<div><i class="icon-cross"></i></div>
+								</div> -->
+							</div>
+							<div class="genre-position">
+								<div class="p-lyrics-genre group">
+									<input type="text" name="genre" class="input lyrics-genre" placeholder="ژانر">
+									<a href="#" class="add-icon"><i class="icon-plus"></i></a>
+								</div>
+								<div class="p-suggested-genres group">
+									<a href="#" class="suggest" title="پاپ"><span></span>پاپ</a>
+									<a href="#" class="suggest" title="رپ"><span></span>رپ</a>
+									<a href="#" class="suggest" title="هیپ‌هاپ"><span></span>هیپ‌هاپ</a>
+								</div>
+							</div>
+						</div>
+					</div>
+					<div class="send">
+						<a href="#" class="ok"><i class="icon-check"></i>فرستادن</a>
+						<a href="#" class="draft"><i class="icon-text"></i>پیش‌نویس</a>
+						<!-- <a href="#" class="cancel"><i class="icon-cross"></i>انصراف</a> -->
+					</div>
+				</div>
+				
+			</div>
+		</section>
+		<script type="text/javascript">
+			function addEvent(elm, evt, fn) {
+				elm.addEventListener(evt, fn, false);
+			}
+			function matches(elm, selectors) {
+				var possibles = document.querySelectorAll(selectors),
+					i = possibles.length;
+				while (i) {
+					i -= 1;
+					if (elm === possibles[i]) {
+						return true;
+					}
+				}
+			}
+			function getAncestors(elm) {
+				var bucket = [];
+				do {
+					bucket[bucket.length] = elm;
+					elm = elm.parentNode;
+				} while (elm);
+				return bucket;
+			}
+			function liveWrapper(selector, method) {
+				return function (e) {
+					var target = e.target,
+						ancestors = getAncestors(target),
+						i = 0,
+						l = ancestors.length,
+						elem;
+
+					while (i < l) {
+						elem = ancestors[i];
+						if (matches(elem, selector)) {
+							method.call(elem, e);
+							break;
+						}
+						i += 1;
+					}
+				};
+			}
+			function live(items, evt, fn) {
+				var callback2 = liveWrapper(items, fn);
+				addEvent(document, evt, callback2);
+
+			}
+
+						
+			function hasClass(el, selector) {
+
+				var className = " " + selector + " ";
+
+				if ((" " + el.className + " ").replace(/[\n\t]/g, " ").indexOf(className) > -1) {
+					return true;
+				}
+
+				return false;
+				
+			}
+		
+			var genres = [];
+			NodeList.prototype.forEach = Array.prototype.forEach;
+
+			live(
+				'.suggest', 
+				'click', 
+				function(e) {
+					e.preventDefault();
+					if(hasClass(this,'selected')){
+						this.classList.remove('selected');
+						var arr = genres.indexOf(this.getAttribute('title'));
+						if( !(arr < 0) ){
+							genres.splice(arr, 1);
+						}
+					}
+					else{
+						this.classList.add('selected');
+						genres.push(this.getAttribute('title'));
+					}
+					console.log(genres);
+				}
+			);
+
+/* 			document.querySelectorAll('.suggest').forEach(function(element){	
+				element.onclick = function(e){					
+					if(hasClass(this,'selected')){
+						element.classList.remove('selected');
+						var arr = genres.indexOf(element.getAttribute('title'));
+						if( !(arr < 0) ){
+							genres.splice(arr, 1);
+						}
+					}
+					else{
+						element.classList.add('selected');
+						genres.push(element.getAttribute('title'));
+					}
+					console.log(genres);
+					return false;
+				}
+			});
+ */			
+			document.querySelectorAll('.type a').forEach(function(element){
+				element.onclick = function(){
+					if(hasClass(this,'selected')){
+						return false;
+					}
+					document.querySelectorAll('.type a').forEach(function(element2){
+						element2.classList.remove('selected');
+					});
+					element.classList.add('selected');
+					
+					if(hasClass(this,'two') && hasClass(this,'selected')){
+						document.querySelector('.right').classList.add('width0');
+						document.querySelector('.left').classList.add('width100');
+						document.querySelector('.left .middle textarea').classList.add('small');
+						document.querySelector('.left .middle .album').classList.add('width30');
+					}
+					else{
+						document.querySelector('.right').classList.remove('width0');
+						document.querySelector('.left').classList.remove('width100');
+						document.querySelector('.left .middle textarea').classList.remove('small');
+						document.querySelector('.left .middle .album').classList.remove('width30');						
+					}
+					return false;
+				}
+			});
+			
+			function addGenre(){
+				if(document.querySelectorAll('.p-lyrics-genre .lyrics-genre').length > 0){
+					var val = document.querySelector('.p-lyrics-genre .lyrics-genre').value;
+					var a = document.createElement('a');
+					a.href = "#";
+					a.className = "suggest selected";
+					a.title = val;
+					a.innerHTML = '<span></span>'+val;
+					document.querySelector('.p-suggested-genres').appendChild(a);
+					
+					// save
+					
+					document.querySelector('.p-lyrics-genre .lyrics-genre').value = '';
+				}
+			}			
+			document.querySelector('.p-lyrics-genre a').onclick = function(e){				
+				addGenre();
+				return false;
+			}
+			document.querySelector('.p-lyrics-genre [name=genre]').addEventListener('keydown',function(e){
+				if(e.keyCode == 13){
+					addGenre();
+				}
+				return false;
+			});
+			
+			function addSinger(){
+				var val = document.querySelector('.p-singers-name [name=singer]').value;
+				var a = document.createElement('a');
+				a.href = "#";
+				a.className = "singer";
+				a.innerHTML = '<a href="#"><img src="img/profile-picture/jigar.jpg"><span>'+val+'</span></a><div><i class="icon-cross"></i></div>';
+				document.querySelector('.p-singers-name').appendChild(a);
+				document.querySelector('.p-singers-name [name=singer]').value = '';
+			}
+			document.querySelector('.p-singers-name [name=singer]').addEventListener('keydown',function(e){
+				if(e.keyCode == 13){
+					addSinger();
+				}
+				return false;
+			});
+			document.querySelector('.p-singers-name a').onclick = function(e){				
+				addSinger();
+				return false;
+			}
+			live(
+				'.p-singers-name .singer div', 
+				'click',
+				function(e) {
+					this.parentNode.parentNode.removeChild(this.parentNode);
+					e.preventDefault();
+				}
+			);
+			
+			document.querySelector('.album .add .input').addEventListener('keydown',function(e){
+				if(e.keyCode == 13){
+					if( this.value == 'مجتبی'){
+						document.querySelector('.album .result').classList.add('show');
+					}
+					else{
+						document.querySelector('.album .add').classList.add('open');
+						document.querySelector('.album .uploadAlbum').classList.add('openForm');
+						this.disabled = true;					
+					}
+				}
+				return false;
+			});
+			live(
+				'.album .add .add-icon', 
+				'click',
+				function(e) {
+					if(hasClass(this.parentNode,'open')){
+						document.querySelector('.album .add').classList.remove('open');
+						document.querySelector('.album .uploadAlbum').classList.remove('openForm');
+						document.querySelector('.album .add .input').disabled = false;
+					}
+					else{
+						document.querySelector('.album .add').classList.add('open');
+						document.querySelector('.album .uploadAlbum').classList.add('openForm');
+						this.disabled = true;
+					}
+					e.preventDefault();
+				}
+			);
+
+			live(
+				'.result .title a', 
+				'click',
+				function(e) {
+					document.querySelector('.album .result').classList.remove('show');
+					e.preventDefault();
+				}
+			);			
+		</script>
+	</body>
+</html>

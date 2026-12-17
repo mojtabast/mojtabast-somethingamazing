@@ -1,0 +1,201 @@
+/* cala: calendar.add */
+.cala_form{
+	width: 65%;
+	margin: auto;
+	margin-top: 1rem;
+}
+.cala_form input[type=text]{
+	border: 1px solid #F0F0F0;
+	padding: 0.5rem 4%;
+	outline: 0;
+	font: 1rem mitra;
+	width: 92%;
+}
+.cala_form input[type=text]:focus{
+	border: 1px solid #e0e0e0;
+}
+.cala_form select{
+	width: 100%;
+	padding: 0.5rem 1.5%;
+	font: 1rem mitra;
+	outline: 0;
+	border: 1px solid #F0F0F0;
+}
+.cala_form>div{ /* row */
+	width: 100%;
+	margin-top: 1rem;
+	
+}
+.cala_form>div [class^="cala_grid"]{
+	margin-left: 2%;
+	display: inline-block;
+	float: right;
+}
+.cala_form>div [class^="cala_grid"]:last-child{
+	margin-left: 0;
+}
+.cala_grid1{
+	width: 99.8%;
+	margin-left: 0;
+}
+.cala_grid2{
+	width: 49%;
+}
+.cala_grid3{
+	width: 32%;
+}
+.cala_grid4{
+	width: 23.5%;
+}
+.cala_title{
+	margin-top: 3.5rem !important;
+}
+.cala_title input{
+	padding: 0.5rem 2% !important;
+	width: 96% !important;
+}
+.cala_start span{
+	font: 1rem/3rem mitra;
+	margin-right: 8%;
+}
+.cala_start .cala_grid2 div{
+	float: left;
+	display: inline-block;
+	line-height: 2.7rem;
+	margin: 0 0.5rem;
+}
+.cala_start.cala_start input{
+	width: 3rem;
+	direction: ltr;
+	text-align: left;
+	float: left;
+}
+.cala_date input{
+	text-align: left;
+	direction: ltr;
+}
+.cala_date .checkboxes{
+	text-align: left;
+	margin-top: 0.4rem;
+}
+.cala_repeating{
+	background: #f8f8f8;
+	position: relative;
+}
+.cala_repeating:before{
+	border-bottom: 0.5rem solid #f8f8f8;
+	border-right: 0.5rem solid transparent;
+	border-left: 0.5rem solid transparent;
+	position: absolute;
+	top: -0.5rem;
+	left: 1.5rem;
+	content: '';
+}
+.cala_repeating .checkboxes{
+	padding: 1rem;
+}
+.cala_repeat_title{
+	margin-right: 16%;
+	font: 1rem/2.9rem yekan;
+}
+.cala_repeat input{
+	width: 1.5rem !important;
+	margin: 0 0.5rem;
+}
+.cala_repeat span{
+	display: block;
+	margin-top: 0.6rem;
+}
+.cal_customRepeat_title{
+	display: inline-block;
+	margin-right: 8%;
+	font: 1rem/2.9rem yekan;
+}
+.cal_customRepeat_input{
+	display: inline-block;
+	float: left;
+}
+.cal_customRepeat_input_l{
+	display: inline-block;
+}
+.cal_customRepeat_input_l input{
+	width: 4rem !important;
+	direction: ltr;
+}
+.cal_customRepeat_input_r{
+	display: inline-block;
+	width: 7rem;
+	margin-right: 0.5rem;
+}
+.cal_customRepeat_input_r div{
+	display: inline-block;
+	margin: 0 0.5rem;
+}
+.cal_customRepeat_input_r input{
+	display: inline-block;
+	width: 2rem !important;
+	direction: ltr;
+}
+.cala_repeating_custom span{
+	padding: 0 1rem;
+	padding-bottom: 1rem;
+	display: block;
+}
+.cala_repeating_custom input{
+	width: 1.5rem !important;
+	margin: 0 0.3rem;
+}
+.cala_reminder_title{
+	margin-right: 2% !important;
+}
+.cala_reminder span{
+	display: inline-block;
+	margin: 0 0.5rem;
+}
+.cala_reminder select{
+	width: 7rem;
+}
+.cala_reminder .checkboxes{
+	display: inline-block;
+	width: auto;
+	margin-left: 0.5rem;
+}
+.cala_send{
+	margin-bottom: 1rem;
+}
+.cala_send div{
+	display: inline-block;
+	float: left;
+}
+.cala_send input,.cala_send a{
+	display: inline-block;
+	border: 0;
+	margin-right: 0.5rem;
+	font: 1rem yekan;
+	padding: 0.5rem 1rem;
+	cursor: pointer;
+}
+.cala_send a{
+	background: #f5f5f5;
+	color: #666;
+}
+.cala_send a:hover{
+	background: #eee;
+}
+.cala_send input{
+	background: #37B154;
+	color: #fff;
+}
+.cala_send input:hover{
+	background: #249940;
+}
+
+.cala_customRepeat{
+	display: none;
+}
+.cala_repeating_custom{
+	display: none;
+}
+.cala_repeating{
+	display: none;
+}

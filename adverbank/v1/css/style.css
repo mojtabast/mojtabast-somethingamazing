@@ -1,0 +1,1105 @@
+/*! normalize.css v3.0.2 | MIT License | git.io/normalize */
+/**
+ * 1. Set default font family to sans-serif.
+ * 2. Prevent iOS text size adjust after orientation change, without disabling
+ *    user zoom.
+ */
+html {
+  font-family: sans-serif;
+  /* 1 */
+  -ms-text-size-adjust: 100%;
+  /* 2 */
+  -webkit-text-size-adjust: 100%;
+  /* 2 */ }
+
+/**
+ * Remove default margin.
+ */
+body {
+  margin: 0; }
+
+/* HTML5 display definitions
+   ========================================================================== */
+/**
+ * Correct `block` display not defined for any HTML5 element in IE 8/9.
+ * Correct `block` display not defined for `details` or `summary` in IE 10/11
+ * and Firefox.
+ * Correct `block` display not defined for `main` in IE 11.
+ */
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+hgroup,
+main,
+menu,
+nav,
+section,
+summary {
+  display: block; }
+
+/**
+ * 1. Correct `inline-block` display not defined in IE 8/9.
+ * 2. Normalize vertical alignment of `progress` in Chrome, Firefox, and Opera.
+ */
+audio,
+canvas,
+progress,
+video {
+  display: inline-block;
+  /* 1 */
+  vertical-align: baseline;
+  /* 2 */ }
+
+/**
+ * Prevent modern browsers from displaying `audio` without controls.
+ * Remove excess height in iOS 5 devices.
+ */
+audio:not([controls]) {
+  display: none;
+  height: 0; }
+
+/**
+ * Address `[hidden]` styling not present in IE 8/9/10.
+ * Hide the `template` element in IE 8/9/11, Safari, and Firefox < 22.
+ */
+[hidden],
+template {
+  display: none; }
+
+/* Links
+   ========================================================================== */
+/**
+ * Remove the gray background color from active links in IE 10.
+ */
+a {
+  background-color: transparent; }
+
+/**
+ * Improve readability when focused and also mouse hovered in all browsers.
+ */
+a:active,
+a:hover {
+  outline: 0; }
+
+/* Text-level semantics
+   ========================================================================== */
+/**
+ * Address styling not present in IE 8/9/10/11, Safari, and Chrome.
+ */
+abbr[title] {
+  border-bottom: 1px dotted; }
+
+/**
+ * Address style set to `bolder` in Firefox 4+, Safari, and Chrome.
+ */
+b,
+strong {
+  font-weight: bold; }
+
+/**
+ * Address styling not present in Safari and Chrome.
+ */
+dfn {
+  font-style: italic; }
+
+/**
+ * Address variable `h1` font-size and margin within `section` and `article`
+ * contexts in Firefox 4+, Safari, and Chrome.
+ */
+h1 {
+  font-size: 2em;
+  margin: 0.67em 0; }
+
+/**
+ * Address styling not present in IE 8/9.
+ */
+mark {
+  background: #ff0;
+  color: #000; }
+
+/**
+ * Address inconsistent and variable font size in all browsers.
+ */
+small {
+  font-size: 80%; }
+
+/**
+ * Prevent `sub` and `sup` affecting `line-height` in all browsers.
+ */
+sub,
+sup {
+  font-size: 75%;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline; }
+
+sup {
+  top: -0.5em; }
+
+sub {
+  bottom: -0.25em; }
+
+/* Embedded content
+   ========================================================================== */
+/**
+ * Remove border when inside `a` element in IE 8/9/10.
+ */
+img {
+  border: 0; }
+
+/**
+ * Correct overflow not hidden in IE 9/10/11.
+ */
+svg:not(:root) {
+  overflow: hidden; }
+
+/* Grouping content
+   ========================================================================== */
+/**
+ * Address margin not present in IE 8/9 and Safari.
+ */
+figure {
+  margin: 1em 40px; }
+
+/**
+ * Address differences between Firefox and other browsers.
+ */
+hr {
+  -moz-box-sizing: content-box;
+  box-sizing: content-box;
+  height: 0; }
+
+/**
+ * Contain overflow in all browsers.
+ */
+pre {
+  overflow: auto; }
+
+/**
+ * Address odd `em`-unit font size rendering in all browsers.
+ */
+code,
+kbd,
+pre,
+samp {
+  font-family: monospace, monospace;
+  font-size: 1em; }
+
+/* Forms
+   ========================================================================== */
+/**
+ * Known limitation: by default, Chrome and Safari on OS X allow very limited
+ * styling of `select`, unless a `border` property is set.
+ */
+/**
+ * 1. Correct color not being inherited.
+ *    Known issue: affects color of disabled elements.
+ * 2. Correct font properties not being inherited.
+ * 3. Address margins set differently in Firefox 4+, Safari, and Chrome.
+ */
+button,
+input,
+optgroup,
+select,
+textarea {
+  color: inherit;
+  /* 1 */
+  font: inherit;
+  /* 2 */
+  margin: 0;
+  /* 3 */ }
+
+/**
+ * Address `overflow` set to `hidden` in IE 8/9/10/11.
+ */
+button {
+  overflow: visible; }
+
+/**
+ * Address inconsistent `text-transform` inheritance for `button` and `select`.
+ * All other form control elements do not inherit `text-transform` values.
+ * Correct `button` style inheritance in Firefox, IE 8/9/10/11, and Opera.
+ * Correct `select` style inheritance in Firefox.
+ */
+button,
+select {
+  text-transform: none; }
+
+/**
+ * 1. Avoid the WebKit bug in Android 4.0.* where (2) destroys native `audio`
+ *    and `video` controls.
+ * 2. Correct inability to style clickable `input` types in iOS.
+ * 3. Improve usability and consistency of cursor style between image-type
+ *    `input` and others.
+ */
+button,
+html input[type="button"],
+input[type="reset"],
+input[type="submit"] {
+  -webkit-appearance: button;
+  /* 2 */
+  cursor: pointer;
+  /* 3 */ }
+
+/**
+ * Re-set default cursor for disabled elements.
+ */
+button[disabled],
+html input[disabled] {
+  cursor: default; }
+
+/**
+ * Remove inner padding and border in Firefox 4+.
+ */
+button::-moz-focus-inner,
+input::-moz-focus-inner {
+  border: 0;
+  padding: 0; }
+
+/**
+ * Address Firefox 4+ setting `line-height` on `input` using `!important` in
+ * the UA stylesheet.
+ */
+input {
+  line-height: normal; }
+
+/**
+ * It's recommended that you don't attempt to style these elements.
+ * Firefox's implementation doesn't respect box-sizing, padding, or width.
+ *
+ * 1. Address box sizing set to `content-box` in IE 8/9/10.
+ * 2. Remove excess padding in IE 8/9/10.
+ */
+input[type="checkbox"],
+input[type="radio"] {
+  box-sizing: border-box;
+  /* 1 */
+  padding: 0;
+  /* 2 */ }
+
+/**
+ * Fix the cursor style for Chrome's increment/decrement buttons. For certain
+ * `font-size` values of the `input`, it causes the cursor style of the
+ * decrement button to change from `default` to `text`.
+ */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  height: auto; }
+
+/**
+ * 1. Address `appearance` set to `searchfield` in Safari and Chrome.
+ * 2. Address `box-sizing` set to `border-box` in Safari and Chrome
+ *    (include `-moz` to future-proof).
+ */
+input[type="search"] {
+  -webkit-appearance: textfield;
+  /* 1 */
+  -moz-box-sizing: content-box;
+  -webkit-box-sizing: content-box;
+  /* 2 */
+  box-sizing: content-box; }
+
+/**
+ * Remove inner padding and search cancel button in Safari and Chrome on OS X.
+ * Safari (but not Chrome) clips the cancel button when the search input has
+ * padding (and `textfield` appearance).
+ */
+input[type="search"]::-webkit-search-cancel-button,
+input[type="search"]::-webkit-search-decoration {
+  -webkit-appearance: none; }
+
+/**
+ * Define consistent border, margin, and padding.
+ */
+fieldset {
+  border: 1px solid #c0c0c0;
+  margin: 0 2px;
+  padding: 0.35em 0.625em 0.75em; }
+
+/**
+ * 1. Correct `color` not being inherited in IE 8/9/10/11.
+ * 2. Remove padding so people aren't caught out if they zero out fieldsets.
+ */
+legend {
+  border: 0;
+  /* 1 */
+  padding: 0;
+  /* 2 */ }
+
+/**
+ * Remove default vertical scrollbar in IE 8/9/10/11.
+ */
+textarea {
+  overflow: auto; }
+
+/**
+ * Don't inherit the `font-weight` (applied by a rule above).
+ * NOTE: the default cannot safely be changed in Chrome and Safari on OS X.
+ */
+optgroup {
+  font-weight: bold; }
+
+/* Tables
+   ========================================================================== */
+/**
+ * Remove most spacing between table cells.
+ */
+table {
+  border-collapse: collapse;
+  border-spacing: 0; }
+
+td,
+th {
+  padding: 0; }
+
+@font-face {
+  font-family: 'icomoon';
+  src: url("../fonts/icomoon.eot?g6ejay");
+  src: url("../fonts/icomoon.eot?#iefixg6ejay") format("embedded-opentype"), url("../fonts/icomoon.woff?g6ejay") format("woff"), url("../fonts/icomoon.ttf?g6ejay") format("truetype"), url("../fonts/icomoon.svg?g6ejay#icomoon") format("svg");
+  font-weight: normal;
+  font-style: normal; }
+[class^="icon-"], [class*=" icon-"] {
+  font-family: 'icomoon';
+  speak: none;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+  /* Better Font Rendering =========== */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale; }
+
+.icon-monitor:before {
+  content: "\e021"; }
+
+.icon-cog:before {
+  content: "\e023"; }
+
+.icon-paper:before {
+  content: "\e034"; }
+
+.icon-search:before {
+  content: "\e036"; }
+
+.icon-head:before {
+  content: "\e074"; }
+
+.icon-check:before {
+  content: "\e116"; }
+
+.icon-cross:before {
+  content: "\e117"; }
+
+@font-face {
+  font-family: y;
+  src: url("../fonts/BYekan.ttf") format("TrueType"); }
+@font-face {
+  font-family: is;
+  src: url("../fonts/is.woff") format("woff"); }
+@font-face {
+  font-family: isb;
+  src: url("../fonts/isb.woff") format("woff"); }
+html, button, input, textarea, select {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizelegibility; }
+
+html {
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box; }
+
+*, *:before, *:after {
+  -webkit-box-sizing: inherit;
+  -moz-box-sizing: inherit;
+  box-sizing: inherit; }
+
+html, body {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+  direction: rtl;
+  text-align: right; }
+
+body {
+  font: 1rem is; }
+
+a {
+  text-decoration: none;
+  color: #333; }
+  a:hover {
+    color: #000; }
+
+.group:after, .photos .tabs:after, .flow ul:after, footer:after {
+  display: table;
+  clear: both;
+  content: ''; }
+
+@-webkit-keyframes rotator {
+  0% {
+    -webkit-transform: rotate(0deg);
+    transform: rotate(0deg); }
+  100% {
+    -webkit-transform: rotate(360deg);
+    transform: rotate(360deg); } }
+@keyframes rotator {
+  0% {
+    -webkit-transform: rotate(0deg);
+    transform: rotate(0deg); }
+  100% {
+    -webkit-transform: rotate(360deg);
+    transform: rotate(360deg); } }
+@-webkit-keyframes shake {
+  0%, 100% {
+    -webkit-transform: translate3d(0, 0, 0);
+    transform: translate3d(0, 0, 0); }
+  10%, 30%, 50%, 70%, 90% {
+    -webkit-transform: translate3d(-4px, 0, 0);
+    transform: translate3d(-4px, 0, 0); }
+  20%, 40%, 60%, 80% {
+    -webkit-transform: translate3d(4px, 0, 0);
+    transform: translate3d(4px, 0, 0); } }
+@keyframes shake {
+  0%, 100% {
+    -webkit-transform: translate3d(0, 0, 0);
+    transform: translate3d(0, 0, 0); }
+  10%, 30%, 50%, 70%, 90% {
+    -webkit-transform: translate3d(-4px, 0, 0);
+    transform: translate3d(-4px, 0, 0); }
+  20%, 40%, 60%, 80% {
+    -webkit-transform: translate3d(4px, 0, 0);
+    transform: translate3d(4px, 0, 0); } }
+body {
+  font-size: 1rem; }
+
+/* Header */
+.header {
+  width: 100%;
+  padding: 1rem 10%;
+  height: 65%;
+  background: url("../images/head.jpg") center top;
+  background-size: cover;
+  position: relative;
+  overflow: hidden; }
+  .header:before {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.05);
+    content: '';
+    z-index: 0; }
+  .header .logo {
+    font: 1.61803rem y;
+    position: absolute;
+    top: 1rem;
+    right: 10%;
+    color: rgba(255, 255, 255, 0.7); }
+  .header ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    position: absolute;
+    left: 10%;
+    top: 1rem; }
+    .header ul li {
+      float: left; }
+      .header ul li a {
+        display: block;
+        font-family: y;
+        padding-right: 1rem;
+        line-height: 2.61803rem;
+        color: rgba(255, 255, 255, 0.7); }
+        .header ul li a:hover {
+          color: #fff; }
+  .header .head-title {
+    font: 2.61803rem y;
+    transform: translate(-50%, -50%);
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    text-align: center;
+    color: #fff; }
+    .header .head-title .register {
+      display: inline-block;
+      clear: both;
+      position: relative;
+      padding: 0.5rem 0;
+      margin: 1.61803rem auto 0 auto;
+      width: 5.75rem;
+      font-size: 1rem;
+      border: 2px solid rgba(255, 255, 255, 0.63);
+      color: rgba(255, 255, 255, 0.9);
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 3px;
+      -webkit-transition: width 0.5s, border-radius 0.5s;
+      -moz-transition: width 0.5s, border-radius 0.5s;
+      -ms-transition: width 0.5s, border-radius 0.5s;
+      -o-transition: width 0.5s, border-radius 0.5s;
+      transition: width 0.5s, border-radius 0.5s; }
+      .header .head-title .register .register-inputs {
+        width: 0;
+        height: 1.61803rem;
+        display: inline-block;
+        overflow: hidden;
+        float: right; }
+        .header .head-title .register .register-inputs input {
+          font-size: 0.9rem;
+          height: 1.61803rem;
+          display: inline-block;
+          float: right;
+          width: 10.5rem;
+          padding: 0 0.5rem;
+          background: rgba(255, 255, 255, 0.1);
+          border: 2px solid rgba(255, 255, 255, 0.63);
+          color: #fff;
+          opacity: 0;
+          outline: 0;
+          -webkit-transform: scale(0.8);
+          -moz-transform: scale(0.8);
+          -ms-transform: scale(0.8);
+          -o-transform: scale(0.8);
+          transform: scale(0.8);
+          -webkit-transition: transform 0.5s 0.5s, opacity 0.5s 0.4s;
+          -moz-transition: transform 0.5s 0.5s, opacity 0.5s 0.4s;
+          -ms-transition: transform 0.5s 0.5s, opacity 0.5s 0.4s;
+          -o-transition: transform 0.5s 0.5s, opacity 0.5s 0.4s;
+          transition: transform 0.5s 0.5s, opacity 0.5s 0.4s;
+          -webkit-border-radius: 3px;
+          -moz-border-radius: 3px;
+          border-radius: 3px; }
+          .header .head-title .register .register-inputs input:first-child {
+            margin-left: 1rem; }
+        .header .head-title .register .register-inputs input::-webkit-input-placeholder {
+          color: #ccc; }
+        .header .head-title .register .register-inputs input:-moz-placeholder {
+          /* Firefox 18- */
+          color: #ccc; }
+        .header .head-title .register .register-inputs input::-moz-placeholder {
+          /* Firefox 19+ */
+          color: #ccc; }
+        .header .head-title .register .register-inputs input:-ms-input-placeholder {
+          color: #ccc; }
+      .header .head-title .register .register-btn {
+        width: 5.75rem;
+        display: inline-block;
+        float: right;
+        line-height: 1.61803rem;
+        position: absolute;
+        left: 0; }
+        .header .head-title .register .register-btn a {
+          display: block;
+          color: #fff; }
+      .header .head-title .register .wrong.wrong {
+        border-color: #CE4040;
+        -webkit-animation: shake 1s;
+        animation: shake 1s; }
+      .header .head-title .register:hover {
+        border: 2px solid rgba(255, 255, 255, 0.8);
+        color: white;
+        background: rgba(255, 255, 255, 0.2); }
+    .header .head-title .register-open {
+      width: 30rem;
+      background: rgba(255, 255, 255, 0.2); }
+      .header .head-title .register-open .register-inputs {
+        width: 24rem;
+        padding: 0 1rem; }
+        .header .head-title .register-open .register-inputs input {
+          opacity: 1;
+          -webkit-transform: scale(1);
+          -moz-transform: scale(1);
+          -ms-transform: scale(1);
+          -o-transform: scale(1);
+          transform: scale(1); }
+      .header .head-title .register-open .register-btn a:hover {
+        color: #ccc; }
+    .header .head-title .register-loading {
+      -webkit-border-radius: 100%;
+      -moz-border-radius: 100%;
+      border-radius: 100%;
+      width: 2.85rem;
+      border-right: 2px solid rgba(255, 255, 255, 0.3);
+      border-left: 2px solid  #fff;
+      border-top: 2px solid rgba(255, 255, 255, 0.3);
+      border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+      -webkit-animation: rotator 1.1s 0.5s infinite linear;
+      animation: rotator 1.1s 0.5s infinite linear; }
+      .header .head-title .register-loading .register-inputs {
+        opacity: 0;
+        width: 0;
+        padding: 0; }
+      .header .head-title .register-loading .register-btn {
+        opacity: 0;
+        width: 0; }
+    .header .head-title .register-icon, .header .head-title .register-message {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      -webkit-transition: all 0.3s;
+      -moz-transition: all 0.3s;
+      -ms-transition: all 0.3s;
+      -o-transition: all 0.3s;
+      transition: all 0.3s;
+      -webkit-transform: translate(-50%, -10%);
+      -moz-transform: translate(-50%, -10%);
+      -ms-transform: translate(-50%, -10%);
+      -o-transform: translate(-50%, -10%);
+      transform: translate(-50%, -10%);
+      font-size: 1.61803rem;
+      opacity: 0;
+      visibility: hidden; }
+    .header .head-title .register-failed {
+      background: rgba(255, 0, 0, 0.5);
+      border: 2px solid rgba(255, 0, 0, 0.5);
+      width: 2.85rem;
+      -webkit-border-radius: 100%;
+      -moz-border-radius: 100%;
+      border-radius: 100%; }
+      .header .head-title .register-failed .register-icon {
+        visibility: visible;
+        opacity: 1;
+        -webkit-transform: translate(-50%, -50%);
+        -moz-transform: translate(-50%, -50%);
+        -ms-transform: translate(-50%, -50%);
+        -o-transform: translate(-50%, -50%);
+        transform: translate(-50%, -50%); }
+      .header .head-title .register-failed .register-inputs {
+        opacity: 0;
+        width: 0;
+        padding: 0; }
+      .header .head-title .register-failed .register-btn {
+        opacity: 0;
+        width: 0; }
+      .header .head-title .register-failed:hover {
+        background: rgba(255, 0, 0, 0.5);
+        border: 2px solid rgba(255, 0, 0, 0.5); }
+    .header .head-title .register-success {
+      background: rgba(46, 185, 68, 0.5);
+      border: 2px solid rgba(46, 185, 68, 0.5);
+      width: 2.85rem;
+      -webkit-border-radius: 100%;
+      -moz-border-radius: 100%;
+      border-radius: 100%; }
+      .header .head-title .register-success .register-icon {
+        visibility: visible;
+        opacity: 1;
+        -webkit-transform: translate(-50%, -50%);
+        -moz-transform: translate(-50%, -50%);
+        -ms-transform: translate(-50%, -50%);
+        -o-transform: translate(-50%, -50%);
+        transform: translate(-50%, -50%); }
+        .header .head-title .register-success .register-icon i:before {
+          content: "\e116"; }
+      .header .head-title .register-success .register-inputs {
+        opacity: 0;
+        width: 0;
+        padding: 0; }
+      .header .head-title .register-success .register-btn {
+        opacity: 0;
+        width: 0; }
+      .header .head-title .register-success:hover {
+        background: rgba(46, 185, 68, 0.5);
+        border: 2px solid rgba(46, 185, 68, 0.5); }
+    .header .head-title .register-message.register-message {
+      font-size: 1rem;
+      width: 100%;
+      overflow: hidden; }
+    .header .head-title .register-show-message .register-message {
+      visibility: visible;
+      opacity: 1;
+      -webkit-transform: translate(-50%, -50%);
+      -moz-transform: translate(-50%, -50%);
+      -ms-transform: translate(-50%, -50%);
+      -o-transform: translate(-50%, -50%);
+      transform: translate(-50%, -50%);
+      -webkit-transition: all 0.5s 0.4s;
+      -moz-transition: all 0.5s 0.4s;
+      -ms-transition: all 0.5s 0.4s;
+      -o-transition: all 0.5s 0.4s;
+      transition: all 0.5s 0.4s; }
+    .header .head-title .register-show-message .register-icon i:before {
+      content: "\e116"; }
+    .header .head-title .register-show-message .register-inputs {
+      opacity: 0; }
+    .header .head-title .register-show-message .register-btn {
+      opacity: 0; }
+    .header .head-title .register-show-success-message {
+      border: 2px solid rgba(46, 185, 68, 0.5);
+      background: rgba(46, 185, 68, 0.5); }
+      .header .head-title .register-show-success-message:hover {
+        border: 2px solid rgba(46, 185, 68, 0.5);
+        background: rgba(46, 185, 68, 0.5); }
+    .header .head-title .register-show-failed-message {
+      border: 2px solid rgba(255, 0, 0, 0.5);
+      background: rgba(255, 0, 0, 0.5); }
+      .header .head-title .register-show-failed-message:hover {
+        border: 2px solid rgba(255, 0, 0, 0.5);
+        background: rgba(255, 0, 0, 0.5); }
+
+/* Search */
+.search {
+  width: 100%;
+  padding: 0 10%;
+  position: relative;
+  border-bottom: 1px solid #eeeeee; }
+  .search input {
+    width: 100%;
+    padding: 1rem;
+    padding-right: 3rem;
+    border: 0;
+    font: 1rem y;
+    border-bottom: 1px solid #ddd;
+    outline: 0; }
+    .search input:focus {
+      border-bottom: 1px solid #bbb; }
+  .search .icon-search {
+    position: absolute;
+    right: 10%;
+    padding-right: 1rem;
+    top: 0.8rem;
+    font-size: 1.61803rem;
+    color: #444; }
+  .search .search-settings {
+    position: absolute;
+    left: 10%;
+    padding-left: 1rem;
+    top: 0.8rem;
+    font-size: 1.61803rem;
+    color: #ccc; }
+    .search .search-settings:hover {
+      color: #333; }
+
+/* Media: Photos*/
+.photos {
+  width: 100%;
+  margin-top: 0.5rem; }
+  .photos .tabs {
+    list-style: none;
+    margin: 0;
+    padding: 1rem 10%;
+    display: block; }
+    .photos .tabs li {
+      float: right; }
+      .photos .tabs li a {
+        font: 1rem y;
+        padding: 0.5rem 1rem;
+        display: inline-block;
+        color: #333; }
+        .photos .tabs li a:hover {
+          color: #E75A42; }
+      .photos .tabs li span {
+        margin: 0 0.5rem;
+        color: #ccc; }
+      .photos .tabs li .selected {
+        position: relative;
+        background: #333;
+        color: #fff;
+        border-radius: 5px; }
+        .photos .tabs li .selected:hover {
+          color: #fff; }
+
+.photos-content {
+  list-style: none;
+  margin: 1rem 10% 0 7.5%;
+  padding: 0;
+  clear: both;
+  position: relative;
+  opacity: 1;
+  -webkit-transform: scale(1);
+  -moz-transform: scale(1);
+  -ms-transform: scale(1);
+  -o-transform: scale(1);
+  transform: scale(1);
+  -webkit-transition: all 0.3s;
+  -moz-transition: all 0.3s;
+  -ms-transition: all 0.3s;
+  -o-transition: all 0.3s;
+  transition: all 0.3s; }
+  .photos-content li {
+    float: right;
+    width: 22%;
+    margin-left: 3%;
+    margin-bottom: 3%;
+    position: relative;
+    display: block; }
+    .photos-content li img {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-size: cover;
+      background-position: center center;
+      z-index: 1; }
+    .photos-content li .p-cat {
+      position: absolute;
+      top: 1rem;
+      left: 1rem;
+      color: #fff;
+      padding: 0.1rem 0.3rem;
+      background: rgba(0, 0, 0, 0.4);
+      font: 1rem y;
+      z-index: 2;
+      opacity: 0;
+      transition: all 0.4s; }
+    .photos-content li:hover .p-cat {
+      opacity: 1; }
+    .photos-content li .p-title {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      padding: 1rem;
+      background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+      color: #fff;
+      font: 1rem is;
+      z-index: 2;
+      transition: all 0.13s; }
+    .photos-content li:hover .p-title {
+      opacity: 1;
+      background: linear-gradient(transparent, rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.9));
+      padding-bottom: 1.2rem; }
+  .photos-content .d34:before {
+    width: 100%;
+    padding-top: 125%;
+    display: block;
+    content: '';
+    background: #eeeeee; }
+  .photos-content .d44:before {
+    width: 100%;
+    padding-top: 100%;
+    display: block;
+    content: '';
+    background: #eeeeee; }
+
+.photos-old {
+  -webkit-transform: scale(0.95);
+  -moz-transform: scale(0.95);
+  -ms-transform: scale(0.95);
+  -o-transform: scale(0.95);
+  transform: scale(0.95);
+  opacity: 0; }
+
+/* Flow */
+.flow {
+  width: 100%;
+  padding: 2rem 10%;
+  background: #eeeeee;
+  border-top: 1px solid #ddd;
+  border-bottom: 1px solid #ddd; }
+  .flow .flow-head {
+    font: 1.61803rem y;
+    color: #666;
+    text-align: center;
+    margin-bottom: 2rem; }
+  .flow ul {
+    list-style: none;
+    padding: 0;
+    margin: 0; }
+    .flow ul li {
+      width: 33%;
+      float: right;
+      text-align: center; }
+      .flow ul li i {
+        font-size: 1.7rem;
+        display: inline-block;
+        border: 2px solid #333;
+        padding: 2rem;
+        border-radius: 100%;
+        margin-bottom: 1rem; }
+      .flow ul li:nth-child(2) i {
+        border: 2px solid #005174; }
+      .flow ul li:nth-child(2) i, .flow ul li:nth-child(2) {
+        color: #005174; }
+      .flow ul li:nth-child(3) i {
+        border: 2px solid #006C06;
+        font-size: 2.5rem;
+        line-height: 2rem;
+        padding: 1.85rem 1.6rem; }
+      .flow ul li:nth-child(3) i, .flow ul li:nth-child(3) {
+        color: #006C06; }
+      .flow ul li .flow-title {
+        font: 1rem is; }
+
+/* Text */
+.text-content {
+  margin: 1rem 10% 0 7.5%;
+  padding-bottom: 2rem;
+  position: relative; }
+
+.table {
+  display: table;
+  width: 100%;
+  table-layout: fixed; }
+  .table .table-head {
+    display: table-row;
+    font: 1rem y;
+    border-bottom: 1px solid #eeeeee; }
+    .table .table-head div {
+      display: table-cell;
+      padding: 1rem;
+      border-bottom: 1px solid #ccc;
+      border-top: 1px solid #f6f6f6;
+      vertical-align: middle; }
+    .table .table-head .table-city {
+      width: 8.5rem; }
+    .table .table-head .table-sort {
+      width: 3rem;
+      color: #ccc;
+      cursor: pointer;
+      text-align: center; }
+      .table .table-head .table-sort:hover {
+        color: #333; }
+  .table .table-row {
+    display: table-row;
+    font-family: is;
+    color: #555;
+    -webkit-transition: all 0.5s;
+    -moz-transition: all 0.5s;
+    -ms-transition: all 0.5s;
+    -o-transition: all 0.5s;
+    transition: all 0.5s;
+    -webkit-transform: translate(0);
+    -moz-transform: translate(0);
+    -ms-transform: translate(0);
+    -o-transform: translate(0);
+    transform: translate(0);
+    opacity: 1; }
+    .table .table-row div {
+      display: table-cell;
+      padding: 0.8rem 1rem; }
+    .table .table-row .table-city {
+      width: 8.5rem; }
+    .table .table-row:nth-child(2n) {
+      background: #f8f8f8; }
+    .table .table-row:hover {
+      background: #F5F9FF; }
+
+.text-old .table-row {
+  -webkit-transform: translateY(50%);
+  -moz-transform: translateY(50%);
+  -ms-transform: translateY(50%);
+  -o-transform: translateY(50%);
+  transform: translateY(50%);
+  opacity: 0; }
+
+.blog-posts {
+  width: 100%;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  position: relative; }
+  .blog-posts li {
+    position: relative;
+    width: 25%;
+    float: right; }
+    .blog-posts li a.post {
+      display: block; }
+      .blog-posts li a.post:before {
+        width: 100%;
+        padding-top: 75%;
+        display: block;
+        content: '';
+        background: #eeeeee; }
+      .blog-posts li a.post img {
+        position: absolute;
+        top: 0;
+        right: 0;
+        width: 100%;
+        height: 100%; }
+      .blog-posts li a.post .b-title {
+        position: absolute;
+        width: 100%;
+        bottom: 0;
+        right: 0;
+        padding: 1rem;
+        color: #fff;
+        background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+        transition: all 0.13s; }
+      .blog-posts li a.post:hover .b-title {
+        background: linear-gradient(transparent, rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.9));
+        padding-bottom: 1.2rem; }
+    .blog-posts li:last-child {
+      position: absolute;
+      left: 0;
+      width: 7rem;
+      height: 100%;
+      transition: all 0.5s; }
+      .blog-posts li:last-child a {
+        display: block;
+        height: 100%;
+        color: rgba(255, 255, 255, 0.7);
+        font: 1.61803rem y;
+        background: linear-gradient(to right, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6), transparent);
+        transition: all 0.5s; }
+        .blog-posts li:last-child a span {
+          display: inline-block;
+          position: absolute;
+          top: 50%;
+          left: 50%;
+          transform: translate(-50%, -50%); }
+      .blog-posts li:last-child:hover {
+        width: 8rem; }
+        .blog-posts li:last-child:hover a {
+          background: linear-gradient(to right, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7), transparent);
+          color: #fff; }
+
+/* Certificates */
+.cer table {
+  margin: 1rem auto; }
+  .cer table td {
+    padding: 0 0.5rem;
+    opacity: 0.5; }
+    .cer table td img {
+      height: 50px; }
+    .cer table td:hover {
+      opacity: 1; }
+
+/* Footer */
+footer {
+  width: 100%;
+  padding: 1rem 10%; }
+  footer .footer-right {
+    display: inline-block;
+    float: right;
+    color: #666; }
+  footer .footer-left {
+    display: inline-block;
+    float: left; }
+    footer .footer-left a {
+      color: #444;
+      font: 1rem y;
+      padding-right: 1rem; }
+      footer .footer-left a:hover {
+        color: #E75A42; }
+
+/* Fixed Header */
+.tabs_fixed {
+  top: 0;
+  right: 0;
+  position: fixed;
+  z-index: 1995;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 6px 5px -3px rgba(0, 0, 0, 0.1);
+  -webkit-transition: -webkit-transform 0.5s;
+  -moz-transition: -moz-transform 0.5s;
+  -ms-transition: -ms-transform 0.5s;
+  -o-transition: -o-transition 0.5s;
+  transition: transform 0.5s; }
+
+.fixed_direction {
+  -webkit-transform: translateY(-100%);
+  -moz-transform: translateY(-100%);
+  -ms-transform: translateY(-100%);
+  -o-transform: translateY(-100%);
+  transform: translateY(-100%); }
+
+/*# sourceMappingURL=style.css.map */

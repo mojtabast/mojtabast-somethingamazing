@@ -1,0 +1,155 @@
+/* f: folder*/
+.left .f_foldersList{
+	position: relative;
+}
+.left .f_foldersList.e-loading:before{
+	position: absolute;
+	right: 0;
+	top: 0;
+	width: 100%;
+	height: 100%;
+	background: #fff;
+	opacity: 0.5;
+	content: '';
+}
+
+.left .f_folders{
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	display: table;
+	width: 100%;
+	table-layout: fixed;
+	border-collapse: collapse;
+}
+.left .f_folders li{
+	display: table-row;
+	border-bottom: 1px solid #f5f5f5;
+}
+.left .f_folders li>div{
+	display: table-cell;
+	vertical-align: middle;
+	font: 1rem yekan;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	padding: 0.7rem;
+}
+.left .f_folders .name{
+	color: #666;
+	padding-right: 1rem;
+}
+.left .f_folders .name input{
+	border: 0;
+	width: 100%;
+	outline: 0;
+	font: 1rem yekan;
+	background: transparent;
+}
+.left .f_folders .star{
+	width: 3rem;
+	text-align: center;
+	color: #666;
+}
+.left .f_folders .count{
+	width: 3rem;
+	text-align: center;
+	color: #666;
+}
+.left .f_folders .space{
+	width: 6rem;
+	text-align: center;
+	color: #666;
+}
+.left .f_folders .space .unit{
+	font: 0.6rem arial;
+	color: #ccc;
+}
+.left .f_folders .tool{
+	width: 4rem;
+	text-align: right;
+	overflow: visible;
+}
+.left .f_folders .tool a{
+	display: none;
+	color: #666;
+	font-size: 1rem;
+	line-height: 0;
+	vertical-align: sub;
+}
+.left .f_folders .tool a:hover{
+	color: #000;
+}
+.left .f_folders .tool .f_deleteFolder:hover{
+	color: red;
+}
+.left .f_folders li:hover{
+	background: #fcfcfc;
+}
+.left .f_folders li:hover .tool a{
+	display: inline-block;
+}
+.left .f_folders .f_header{
+	border-bottom: 1px solid #eee;
+	cursor: default;
+}
+.left .f_folders .f_header:hover{
+	background: none;
+}
+.f_systemFolder{
+	background: #fbfbfb;
+}
+.f_systemFolder:hover{
+	background: #fbfbfb !important;
+}
+.left .f_addFolder{
+	padding: 0 1rem;
+}
+.f_row:hover{
+	background: none !important;
+}
+.f_title{
+	display: block !important;
+	padding-bottom: 0.5rem;
+	width: 100%;
+}
+.f_title span{
+	display: inline-block;
+}
+.f_title .btn{
+	float: left;
+}
+.f_title .f_save{
+	color: green;
+	margin-left: 0.4rem;
+}
+.f_title .f_cancel{
+	color: red;
+}
+.f_content{
+	display: block !important;
+	width: 100%;
+}
+.f_content span{
+	width: 30%;
+	display: inline-block;
+	float: right;
+	margin-left: 5%;
+}
+.f_content span:last-child{
+	margin-left: 0;
+}
+.f_content span input,.f_content span select{
+	width: 96%;
+	padding:2%;
+	outline: 0;
+	border: 1px solid #F0F0F0;
+	font: 1rem mitra;
+}
+.left .f_addFolder .f_input{
+	padding: 0.5rem 0;
+	border: 0;
+	outline: 0;
+	width: 100%;
+	font: 1rem yekan;
+}

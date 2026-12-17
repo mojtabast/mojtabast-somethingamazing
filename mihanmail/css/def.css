@@ -1,0 +1,140 @@
+@font-face{
+	font-family: yekan;
+	src: url('../fonts/BYekan.ttf') format('TrueType');
+}
+@font-face{
+	font-family: mitra;
+	src: url('../fonts/BMitra.ttf') format('TrueType');
+}
+html,body{
+	width: 100%;
+	height: 100%;
+	font: 1rem/2 mitra;
+}
+body{
+	margin: 0;
+	padding: 0;
+	direction: rtl;
+}
+a{
+	color: #111;
+	text-decoration: none;
+}
+.group:after{
+	display: table;
+	clear: both;
+	content: '';
+}
+
+.notification{
+	width: 22rem;
+	position: fixed;
+	background: #fff;
+	top: 10%;
+	right: 50%;
+	margin-right: -10rem;
+	z-index: 1374;
+	box-shadow: 0 0 5px rgba(0, 0, 0, 0.17);
+	-webkit-animation: notification-opacity 0.2s;	
+	-moz-animation: notification-opacity 0.2s;	
+	animation: notification-opacity 0.2s;		
+}
+.notification .icon{
+	position: absolute;
+	width: 6rem;
+	float: right;
+	background: #f5f5f5;
+	height: 100%;
+}
+.notification .icon i{
+	font-size: 2rem;
+	line-height: 2rem;
+	position: absolute;
+	top: 50%;
+	right: 50%;
+	margin-top: -1rem;
+	margin-right: -1rem;
+	height: 2rem;
+	-webkit-animation: notification-icon 0.3s;	
+	-moz-animation: notification-icon 0.3s;	
+	animation: notification-icon 0.3s;	
+}
+.notification .text{
+	width: 15rem;
+	float: left;
+	font: 1rem yekan;
+	padding: 1rem 0.5rem;
+	-webkit-animation: notification-opacity 1s;	
+	-moz-animation: notification-opacity 1s;	
+	animation: notification-opacity 1s;	
+}
+@-webkit-keyframes notification-icon{
+	0%{-webkit-transform: scale(0);}
+	60%{-webkit-transform: scale(0);}
+	100%{-webkit-transform: scale(1);}
+}
+@-moz-keyframes notification-icon{
+	0%{-moz-transform: scale(0);}
+	50%{-moz-transform: scale(0);}
+	100%{-moz-transform: scale(1);}
+}
+@keyframes notification-icon{
+	0%{transform: scale(0);}
+	50%{transform: scale(0);}
+	100%{transform: scale(1);}
+}
+@-webkit-keyframes notification-opacity{
+	0%{opacity: 0;}
+	100%{opacity: 1;}
+}
+@-moz-keyframes notification-opacity{
+	0%{opacity: 0;}
+	100%{opacity: 1;}
+}
+@keyframes notification-opacity{
+	0%{opacity: 0;}
+	100%{opacity: 1;}
+}
+
+.star{
+	display: inline-block;
+	color: #777;
+	font-size: 1.3rem;
+	line-height: 0;
+}
+.star i{
+	vertical-align: middle;
+	display: inline-block;
+	margin-top: 0.2rem;
+}
+.star:hover i{
+	color: #FFCE51;
+}
+.star.s-loading i{
+	color: #FFCE51;
+}
+
+.stared i{
+	-webkit-animation: stared 0.2s;
+	-moz-animation: stared 0.2s;
+	animation: stared 0.2s;
+}
+.stared i:before{
+	content: "\e600";
+	color: #FFCE51;
+}
+@-webkit-keyframes stared{
+	0%{-webkit-transform: scale(0.5);}
+	50%{-webkit-transform: scale(0.5);}
+	100%{-webkit-transform: scale(1);}
+}
+@-moz-keyframes stared{
+	0%{-moz-transform: scale(0.5);}
+	50%{-moz-transform: scale(0.5);}
+	100%{-moz-transform: scale(1);}
+}
+@keyframes stared{
+	0%{transform: scale(0.5);}
+	50%{transform: scale(0.5);}
+	100%{transform: scale(1);}
+}

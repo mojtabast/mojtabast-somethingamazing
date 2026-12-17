@@ -1,0 +1,167 @@
+<html>
+    <head>
+        
+        <title> نام نویسی </title>
+        
+        <meta http-equiv="content-type" content="text/html; charset=UTF-8">
+        
+        <link rel="stylesheet" type="text/css" href="style.css" />
+        
+    </head>
+    <body>
+		<section class="login">
+			<div class="bg"></div>
+			<div class="content">
+				<nav class="group">
+					<a href="index.html" class="logo">لوگوی سایت</a>
+					<ul>
+						<li><a href="#">بلاگ</a></li>
+						<li><a href="#">تماس با ما</a></li>
+						<li><a href="login.html" class="register-btn">ورود</a></li>
+					</ul>
+				</nav>
+				<div class="login-box">
+					<div class="login-box-top">
+						<a href="login.html">ورود</a>
+						<a href="#" class="selected">نام‌نویسی</a>
+					</div>
+					<div class="login-box-bottom">
+						<div class="register">
+							<ul class="steps" cid="1">
+								<li name="email">نشانی ایمیل خود را وارد کنید</li>
+								<li name="pass">گذرواژه‌ی دلخواه خود را وارد کنید</li>
+								<li name="user">نام و نام خانوادگی خود را وارد کنید</li>
+							</ul>
+							<div class="input">
+								<form>
+									<input type="text" name="user" class="txt">
+									<a href="#" class="next"><i class="icon-arrow-left3"></i></a>
+								</form>
+							</div>
+							<div class="status">
+								<div class="bg"></div>
+								<div class="level"></div>
+							</div>
+						</div>
+						<div class="register-info">
+							<table>
+								<tr>
+									<td>ایمیل</td>
+									<td name="email">mojtaba2@email.com</td>
+								</tr>
+								<tr>
+									<td>نام و نام‌خانوادگی</td>
+									<td name="user">mojtaba</td>
+								</tr>
+							</table>
+							<div class="terms">تمامی <a href="#">قوانین</a> سایت را می‌پذیرم.</div>
+							<div class="buttons">
+								<a href="#" class="confirm"><i class="icon-check"></i>تایید</a>
+								<a href="#" class="cancel"><i class="icon-cross"></i>بازگشت</a>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+        <footer class="index-footer">
+            <div class="right">
+                <a href="#">حریم خصوصی</a>
+                <a href="#">شرایط استفاده</a>
+                <a href="#">بلاگ</a>
+            </div>
+            <div class="left">
+                <a href="#"><i class="icon-twitter"></i></a>
+                <a href="#"><i class="icon-facebook"></i></a>
+            </div>
+        </footer>
+		<script type="text/javascript">
+			var data = {};
+			function register(){
+				var lists = document.querySelectorAll('.steps li');
+				var count = lists.length;
+				
+				var currentID = parseInt(document.querySelector('.steps').getAttribute('cid'));
+				var nextID = currentID+1;				
+								
+				var name = lists[currentID-1].getAttribute('name');
+				var value = document.querySelector('.input .txt').value;
+
+				if( value === ''){
+					// show error
+					return false;
+				}
+				
+				/*
+				if(){
+					validate
+				}
+				*/
+				document.querySelector('.input .txt').value = ''; // empty
+				data[name] = value;
+				
+				for(i=0;i<count;i++){
+					if(currentID-1 == i){
+						lists[i].setAttribute('class','hide');
+					}
+					else if(currentID == i){
+						lists[i].setAttribute('class','show');
+					}
+				}
+				var percent = (currentID*100)/count;
+				document.querySelector('.status .level').setAttribute('style','width:'+percent+'%');				
+				
+				if(nextID > count){
+					// end
+					document.querySelector('.input .txt').disabled = true;
+					document.querySelector('.login .register-info [name=email]').innerText = data.email;
+					document.querySelector('.login .register-info [name=user]').innerText = data.user;
+
+					document.querySelector('.login .register').setAttribute('class','register');
+					document.querySelector('.login .register').classList.add('hide2');
+					
+					document.querySelector('.login .register-info').setAttribute('class','register-info');
+					document.querySelector('.login .register-info').classList.add('show');
+					
+					return false;
+				}
+				
+				document.querySelector('.steps').setAttribute('cid',nextID); // update 				
+				return false;				
+			}
+			function cancel_register(){
+				document.querySelector('.login .steps').setAttribute('cid',1);
+				var data = {};
+				
+				var lists = document.querySelectorAll('.steps li');
+				var count = lists.length;
+
+				for(i=0;i<count;i++){
+					lists[i].setAttribute('class','');
+				}
+				
+				document.querySelector('.login .register').setAttribute('class','register');
+				document.querySelector('.login .register').classList.add('show');
+				
+				document.querySelector('.login .register-info').setAttribute('class','register-info');
+				document.querySelector('.login .register-info').classList.add('hide');
+				
+				document.querySelector('.input .txt').value = ''; // empty
+				document.querySelector('.status .level').setAttribute('style','');
+				
+				document.querySelector('.input .txt').disabled = false;
+				
+				return false;
+			}
+			function confirm_register(){
+				// send data for register
+				alert('فعلن قرار نیست اتفاقی بیفته');
+				return false;
+			}
+			document.querySelector('.login .next').onclick = register;
+			document.querySelector('.login form').onsubmit = register;
+			document.querySelector('.login .cancel').onclick = cancel_register;
+			document.querySelector('.login .confirm').onclick = confirm_register;
+		</script>
+    </body>
+</html>

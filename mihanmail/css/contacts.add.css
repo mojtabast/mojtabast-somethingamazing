@@ -1,0 +1,162 @@
+/* ca: contacts.add */
+
+.ca_form{
+	padding: 1rem;
+}
+
+/* Right Column */
+
+.ca_right_col{
+	width: 20%;
+	float: right;
+}
+
+.ca_profile_picture{
+	width: 5rem;
+	height: 5rem;
+	border-radius: 100%;
+	overflow: hidden;
+	margin: auto;
+	position: relative;
+}
+.ca_profile_picture img{
+	width: 5rem;
+	height: 5rem;
+	border-radius: 100%; 
+}
+.ca_click_to_upload{
+	position: absolute;
+	width: 100%;
+	height: 100%;
+	top: 0;
+	right: 0;
+	background: rgba(255,255,255,0.9);
+	z-index: 1;
+	opacity: 0;
+	-webkit-transition: opacity 0.5s;
+	transition: opacity 0.5s;
+	cursor: pointer;
+}
+.ca_click_to_upload:hover{
+	opacity: 1;
+}
+.ca_click_to_upload span{
+	position: absolute;
+	display: inline-block;
+	left: 50%;
+	top: 50%;
+	-webkit-transform: translate(-50%,-50%);
+	transform: translate(-50%,-50%);
+	font: 1.5rem yekan;
+	color: #000;
+	z-index: 2;
+}
+/* Left Column */
+
+.ca_left_col{
+	width: 79%;
+	float: right;
+}
+.ca_grid1{
+	width: 100%;
+	margin-bottom: 2%;	
+}
+.ca_grid2{
+	width: 48.5%;
+	display: inline-block;
+	float: right;
+	margin-bottom: 2%;
+}
+.ca_grid2-2{
+	margin-right: 3%;
+}
+.ca_input,.ca_text{
+	width: 97%;
+	padding: 1.5%;
+	outline: 0;
+	border: 1px solid #F0F0F0;
+	font: 1.1rem mitra;
+}
+.ca_input:focus,.ca_text:focus{
+	border: 1px solid #e0e0e0;
+}
+.ca_ltr{
+	direction: ltr;
+	font: 1rem arial;
+}
+.ca_group{
+	width: 5rem;
+	margin: auto;
+	margin-top: 2%;
+}
+.checkboxes{
+	width: 100%;
+}
+.checkboxes label{
+	position: relative;
+	padding-right: 1.3rem;
+	color: #ccc;
+	cursor: pointer;
+	font: 1rem yekan;
+}
+.checkboxes label:before{
+	position: absolute;
+	display: inline-block;
+	top: 0.35rem;
+	right: 0;
+	font: 1rem icomoon;
+	content: "\e116";
+	z-index: 1;
+}
+.checkboxes > [type=checkbox],.checkboxes > [type=radio]{
+	display: none;
+}
+.checkboxes [type=checkbox]:checked+label,.checkboxes [type=radio]:checked+label{
+	color: green;
+}
+.checkboxes [type=checkbox]:checked+label:before,.checkboxes [type=radio]:checked+label:before{
+	color: green;
+	display: inline-block;
+}
+.ca_more{
+	display: none;
+}
+.ca_more .birthday span{
+	display: inline-block;
+	width: 25%;
+	float: right;
+}
+.ca_more .birthday span select{
+	width: 96%;
+	padding: 2%;
+	border: 1px solid #F0F0F0;
+}
+.ca_options{
+	width: 99%;
+	clear: both;
+}
+.ca_moreBTN{
+	float: right;
+	padding: 0.5rem 1rem;
+	font: 1rem yekan;
+	background: #f0f0f0;	
+	border-radius: 3px;
+	cursor: pointer;
+}
+.ca_moreBTN.ca_moreBTN_active{
+	background: #f3f3f3;
+	box-shadow: 0 0 7px #ccc inset;
+}
+.ca_save{
+	float: left;
+	padding: 0.5rem 1rem;
+	background: #61D879;
+	color: #fff;
+	font: 1rem yekan;
+	border: 0;
+	border-radius: 3px;
+	cursor: pointer;
+}
+.ca_save:hover{
+	background: #5DCA73;
+}

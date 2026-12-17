@@ -1,0 +1,155 @@
+<html>
+    <head>
+        
+        <title> ورود </title>
+        
+        <meta http-equiv="content-type" content="text/html; charset=UTF-8">
+        
+        <link rel="stylesheet" type="text/css" href="style.css" />
+        
+    </head>
+    <body>
+		<section class="login">
+			<div class="bg"></div>
+			<div class="content">
+				<nav class="group">
+					<a href="index.html" class="logo">لوگوی سایت</a>
+					<ul>
+						<li><a href="#">بلاگ</a></li>
+						<li><a href="#">تماس با ما</a></li>
+						<li><a href="register.html" class="register-btn">ورود</a></li>
+					</ul>
+				</nav>
+				<div class="login-box">
+					<div class="login-box-top">
+						<a href="#" class="selected">ورود</a>
+						<a href="register.html">نام‌نویسی</a>
+					</div>
+					<div class="login-box-bottom">
+						<input type="text" name="user" class="txt" placeholder="نام کاربری">
+						<input type="password" name="pass" class="txt" placeholder="گذرواژه">
+						<div class="send group">
+							<div class="remember">
+								<input type="checkbox" name="m1" id="m1">
+								<label for="m1"><span>ورود برای همیشه</span></label>
+							</div>
+
+							<a href="#" class="submit">ورود</a>
+						</div>
+						<div class="socials">
+							<div class="title">ورود با</div>
+							<a href="#"><i class="icon-facebook2"></i></a>
+							<a href="#"><i class="icon-twitter2"></i></a>
+							<a href="#"><i class="icon-googleplus2"></i></a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+        <footer class="index-footer">
+            <div class="right">
+                <a href="#">حریم خصوصی</a>
+                <a href="#">شرایط استفاده</a>
+                <a href="#">بلاگ</a>
+            </div>
+            <div class="left">
+                <a href="#"><i class="icon-twitter"></i></a>
+                <a href="#"><i class="icon-facebook"></i></a>
+            </div>
+        </footer>
+		<script type="text/javascript">
+		
+function findPos(obj) {
+	var obj2 = obj;
+	var curtop = 0;
+	var curleft = 0;
+	
+	if (document.getElementById || document.all) {
+		do{
+			curleft += obj.offsetLeft-obj.scrollLeft;
+			curtop += obj.offsetTop-obj.scrollTop;
+			obj = obj.offsetParent;
+			obj2 = obj2.parentNode;
+			while (obj2!=obj) {
+				curleft -= obj2.scrollLeft;
+				curtop -= obj2.scrollTop;
+				obj2 = obj2.parentNode;
+			}
+		}
+		while (obj.offsetParent)
+	}
+	else if (document.layers) {
+		curtop += obj.y;
+		curleft += obj.x;
+	}
+	return [curtop, curleft];
+}	
+		// source: http://jsfiddle.net/DruwJ/1/
+		window.smoothScrollTo = (function () {
+		  var timer, start, factor;
+		  
+		  return function (target, duration) {
+			var offset = window.pageYOffset,
+				delta  = target - window.pageYOffset; // Y-offset difference
+			duration = duration || 1000;              // default 1 sec animation
+			start = Date.now();                       // get start time
+			factor = 0;
+			
+			if( timer ) {
+			  clearInterval(timer); // stop any running animations
+			}
+			
+			function step() {
+			  var y;
+			  factor = (Date.now() - start) / duration; // get interpolation factor
+			  if( factor >= 1 ) {
+				clearInterval(timer); // stop animation
+				factor = 1;           // clip to max 1.0
+			  } 
+			  y = factor * delta + offset;
+			  window.scrollBy(0, y - window.pageYOffset);
+			}
+			
+			timer = setInterval(step, 10);
+			return timer;
+		  };
+		}());
+		
+		function clickToDown(){
+			scrollTp = document.body.scrollTop;
+			h = document.body.clientHeight;
+			smoothScrollTo(h,500)
+		}
+		function OnScrollShow(){
+            scrollTp = document.body.scrollTop; // top  
+            scrollBtm = (document.body.scrollTop) + (document.body.clientHeight) -1 ; // Bottom  
+            
+            NodeList.prototype.forEach = Array.prototype.forEach;
+            document.querySelectorAll('.oss').forEach(function(element) {
+                ElementPosition = findPos(element)[0];
+                ElementY = element.clientHeight;
+                
+                if(scrollBtm > ElementPosition && scrollBtm < (ElementPosition+ElementY) ){
+                    element.classList.add('show');
+                }
+                
+                if( scrollTp < (ElementPosition+ElementY) && scrollTp > ElementPosition){
+                    element.classList.add('show');
+                }
+                
+                if( scrollTp > (ElementPosition+ElementY)  || scrollBtm < ElementPosition ){
+                    element.classList.remove('show');
+                }
+                
+            });
+        }
+        document.querySelector('.toDown').onclick = function(){
+			clickToDown();
+			return false;
+		}
+        window.onscroll = function(){		
+            OnScrollShow();
+        }  
+		</script>
+    </body>
+</html>

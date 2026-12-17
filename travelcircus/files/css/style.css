@@ -1,0 +1,777 @@
+@font-face {
+
+    font-family: 'proxima';
+    font-weight: normal;
+    src: url('../fonts/proxima.ttf') format('TrueType');
+}
+@font-face {
+
+    font-family: 'proxima';
+    font-weight: bold;
+    src: url('../fonts/proxima-bold.ttf') format('TrueType');
+}
+
+html{
+    box-sizing: border-box;
+}
+*, *:before, *:after{
+
+    box-sizing: inherit;
+}
+
+html, body{
+
+    width: 100%;
+    height: 100%;
+}
+
+body{
+
+    padding: 0;
+    margin: 0;
+    font: 1rem/1.6 proxima;
+}
+
+ul{
+
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+ul li{
+
+    display: inline-block;
+}
+
+a{
+
+    text-decoration: none;
+    color: #000;
+}
+a:hover{
+
+    color: #1aaa95;
+}
+
+.line-link{
+
+    display: inline-block;
+    position: relative;
+    font-weight: bold;
+}
+.line-link:before{
+
+    position: absolute;
+    bottom: 8px;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: #1aaa95;
+    content: '';
+    z-index: -1;
+}
+.line-link:hover{
+
+    color: #333;
+}
+.line-link:hover:before{
+
+    background: #116456;
+}
+
+section, footer{
+
+    padding: 5rem 7.5%;
+    position: relative;
+}
+
+
+.page{
+
+    width: 100%;
+    height: 100%;
+    margin-top: 110px;
+    transition: all 0.5s;
+}
+/* Navigation */
+nav{
+
+    padding: 2rem 7.5%;
+    overflow: hidden;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1995;
+}
+nav .logo{
+
+    background-image: url('../images/travelcircus_logo_black.png');
+    display: block;
+    width: 253px;
+    height: 46px;
+    float: left;
+}
+
+nav .more{
+
+    float: right;
+    text-transform: uppercase;
+    margin-top: 12px;
+}
+
+nav .menu{
+
+    width: 20px;
+    height: 15px;
+    display: inline-block;
+    margin-right: 0.5rem;
+    cursor: pointer;
+    position: relative;
+    -webkit-transition: height 0.2s;
+    transition: height 0.2s;
+    vertical-align: middle;
+    margin-left: 0.5rem;
+}
+
+nav .menu i{
+
+    width: 100%;
+    height: 2px;
+    background: rgba(0,0,0,0.7);
+    display: block;
+    position: absolute;
+    left: 0;
+    transform: translateY(-50%);
+}
+.m1{
+    top: 0;
+}
+.m2{
+    top: 50%;
+}
+.m3{
+    top: 100%;
+}
+
+
+
+/* BAVARIA */
+.bavaria{
+
+    overflow: hidden;
+}
+.bavaria .image{
+
+    float: left;
+    width: 60%;
+    position: relative;
+}
+.bavaria .image img{
+
+    width: 80%;
+    display: inline-block;
+}
+.bavaria .image .location{
+
+    position: absolute;
+    right: 20%;
+    font: bold 3vw proxima;
+    top: 10%;
+    transform: translateX(50%);
+}
+.bavaria .text{
+
+    float: right;
+    width: 40%;
+}
+
+.bavaria .text a{
+
+    margin-right: 1rem;
+}
+
+.bavaria .text li:last-child a{
+
+    margin-right: 0;
+}
+
+
+/* Content */
+
+.content{
+
+    display: table;
+    width: 100%;
+}
+.content>div{
+
+    display: table-cell;
+    width: 50%;
+    vertical-align: top;
+    position: relative;
+}
+
+.content .left{
+
+}
+.content .left .title{
+
+    font: bold 5vw proxima;
+    text-transform: uppercase;
+}
+
+.content .left .weHave{
+
+    position: absolute;
+    bottom: 0;
+    left: 0;
+}
+.content .left .weHave h4{
+
+    font-size: 2vw;
+}
+.content .left .weHave .scroll {
+
+}
+.content .left .weHave .scroll i{
+
+    position: relative;
+    float: left;
+    width: 2px;
+    height: 70px;
+    background: rgba(0, 0, 0, 1);
+    margin-right: 1rem;
+}
+.content .left .weHave .scroll i:before{
+
+    width: 7px;
+    height: 2px;
+    position: absolute;
+    bottom: 2px;
+    left: 0;
+    background: rgba(0, 0, 0, 1);
+    transform: rotate(-45deg);
+    content: '';
+}
+.content .left .weHave .scroll i:after{
+
+    width: 7px;
+    height: 2px;
+    position: absolute;
+    bottom: 2px;
+    left: -5px;
+    background: rgba(0, 0, 0, 1);
+    transform: rotate(45deg);
+    content: '';
+}
+.content .left .weHave .scroll .text{
+
+    text-transform: uppercase;
+    float: left;
+}
+
+.posts{
+
+    overflow: hidden;
+}
+
+.posts li{
+
+    float: left;
+    width: 47.5%;
+    margin-right: 5%;
+    margin-bottom: 5%;
+}
+.posts li:nth-child(2n){
+
+    margin-right: 0;
+}
+.posts li:nth-child(n+2){
+
+    margin-bottom: 0;
+}
+
+.posts li a{
+
+    display: block;
+}
+
+.posts li a .date{
+
+    display: block;
+    padding-top: 0.5rem;
+    color: #ccc;
+}
+.posts li a img{
+
+    display: block;
+    width: 100%;
+}
+
+.posts li a .title{
+
+    display: block;
+    padding: 1rem 0;
+    font-weight: bold;
+}
+
+/* Offers */
+.offers{
+
+    width: 100%;
+    height: 100%;
+    background: #eee;
+    color: #fff;
+}
+
+/* Top Left */
+.offers .tl{
+
+    position: absolute;
+    top: 7.5%;
+    left: 7.5%;
+}
+.offers .tl .icons li{
+
+    margin-right: 0.75rem;
+    vertical-align: middle;
+}
+
+/* Top right */
+.offers .tr{
+
+    position: absolute;
+    top: 7.5%;
+    right: 7.5%;
+}
+.offers .tr .indicator{
+
+    border-right: 2px solid rgba(255, 255, 255, 0.5);
+}
+.offers .tr .indicator li{
+
+    display: block;
+    padding: 0.25rem 0.5rem;
+    color: rgba(255, 255, 255, 0.5);
+    text-align: right;
+    text-transform: uppercase;
+    position: relative;
+}
+
+.offers .tr .indicator li.selected {
+
+    color: #fff;
+}
+.offers .tr .indicator li.selected:before {
+
+    position: absolute;
+    top: 0;
+    height: 100%;
+    width: 2px;
+    background: #fff;
+    right: -2px;
+    content: '';
+}
+
+/* Bottom right */
+.offers .br{
+
+    position: absolute;
+    bottom: 7.5%;
+    right: 7.5%;
+}
+.offers .br .price{
+
+    color: green;
+    font-weight: bold;
+    font-size: 2vw;
+    text-align: center;
+    display: inline-block;
+    margin-right: 1rem;
+    position: relative;
+}
+.offers .br .price span{
+
+    display: block;
+    text-decoration: line-through;
+    color: red;
+    font-size: 1rem;
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translate(-50%, -75%);
+}
+.offers .br .button {
+
+    background: #1aaa95;
+    color: #fff;
+    padding: 0.75rem 3rem;
+    position: relative;
+    display: inline-block;
+    text-transform: uppercase;
+    font: bold 1rem proxima;
+    border-radius: 3px;
+}
+.offers .br .button span {
+
+    display: block;
+    position: absolute;
+    top: -0.5rem;
+    left: 50%;
+    font-size: 0.8rem;
+    opacity: 0.5;
+    width: 110px;
+    text-transform: lowercase;
+    transform: translate(-50%, -100%);
+    font-weight: normal;
+}
+.offers .br .button:hover {
+
+    background: #166956;
+    color: #ccc;
+}
+
+/* Bottom left */
+.offers .bl{
+
+    position: absolute;
+    bottom: 7.5%;
+    left: 7.5%;
+}
+.offers .bl .row{
+
+    margin-top: 0.75rem;
+}
+.offers .bl .row img{
+
+    margin-right: 0.5rem;
+}
+
+.offers.s1{
+
+    background-image: url('../images/S1.png');
+}
+
+.offers .more{
+
+    color: #000;
+    position: absolute;
+    bottom: -2rem;
+    right: 7.5%;
+    text-transform: uppercase;
+    transform: translateY(100%);
+    z-index: 1995;
+}
+
+/* Recommend */
+.recommend{
+
+}
+
+.recommend h3{
+
+    margin: 3rem 0;
+}
+
+.recommend ul{
+
+}
+.recommend:after{
+
+    display:table;clear:both;content:''
+}
+
+.recommend ul li{
+
+    display: block;
+    float: left;
+    width: 18%;
+    margin-right: 9%;
+}
+.recommend ul li:nth-child(2) a{
+
+    transform: translateY(5%) scale(1.1);
+    transform-origin: top;
+}
+.recommend ul li:nth-child(3) a{
+
+    transform: scale(0.95);
+    transform-origin: top;
+}
+.recommend ul li:nth-child(3) a{
+
+    transform: translateY(-5%) ;
+    transform-origin: top;
+}
+
+.recommend ul li:last-child {
+
+    margin-right: 0;
+}
+
+.recommend ul li a{
+
+    display: block;
+    position: relative;
+}
+.recommend ul li a img{
+
+    width: 100%;
+}
+.recommend ul li a span{
+
+    display: block;
+    position: absolute;
+    bottom: 5%;
+    right: 5%;
+    text-align: right;
+    font-weight: bold;
+    font-size: 2vw;
+    color: #fff;
+}
+/* Newsletter */
+.newsletter{
+
+    text-align: center;
+}
+.newsletter h2{
+
+}
+.newsletter input{
+
+    width: 45%;
+    border: 0;
+    border-bottom: 2px solid #ccc;
+    padding: 1rem;
+    text-align: center;
+    font: 1rem proxima;
+    outline: 0;
+}
+.newsletter input:focus {
+
+    border-bottom-color: #000;
+}
+
+
+/* Footer */
+footer{
+
+    overflow: hidden;
+}
+
+footer .main{
+
+    font-weight: bold;
+    float: left;
+}
+
+footer ul{
+
+    float: right;
+}
+
+footer ul li a{
+
+    display: block;
+    padding: 0.5rem;
+    text-transform: uppercase;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.intro{
+
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 2;
+}
+
+.intro video{
+
+    width: 100%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: -1;
+    transition: all 0.5s;
+}
+
+
+.intro .video-controller{
+
+    display: table;
+    width: 92%;
+    max-width: 700px;
+    position: absolute;
+    bottom: 2.5rem;
+    left: 50%;
+    z-index: 7;
+    /*color: rgba(255,255,255,0.3);*/
+    color: #fff;
+    transform: translateX(-50%);
+    transition: all 0.5s;
+    opacity: 1;
+}
+.intro .video-controller>div{
+
+    display: table-cell;
+    vertical-align: middle;
+}
+.intro .video-controller .bar {
+
+    position: relative;
+}
+.intro .video-controller .bar .bar-line {
+
+    width: 100%;
+    background: rgba(255,255,255,0.3);
+    position: absolute;
+    top: 50%;
+    height: 2px;
+}
+.intro .video-controller .bar .bar-pos {
+
+    left: 0;
+    background: #fff;
+    -webkit-transition: all 0.5s;
+    transition: all 0.5s;
+    position: absolute;
+    top: 50%;
+    height: 2px;
+}
+
+.intro .video-controller .right{
+
+    width: 11rem;
+    padding-left: 1rem;
+}
+.intro .video-controller .right .timer{
+
+    display: inline-block;
+}
+.intro .video-controller .right .timer>div{
+
+    display: inline-block;
+}
+.intro .video-controller .right .timer .all{
+
+    font-weight: bold;
+}
+.intro .video-controller .right .skip{
+
+    display: inline-block;
+    cursor: pointer;
+    margin-left: 1rem;
+    text-transform: uppercase;
+    color: #fff;
+}
+.intro .video-controller .right .skip:hover {
+
+    opacity: 0.5;
+}
+.intro .video-controller .left{
+
+    width: 1rem;
+    padding-right: 1rem;
+}
+.intro .video-controller .left .icon{
+    display: inline-block;
+    vertical-align: middle;
+}
+.intro .video-controller .left .icon:hover{
+
+    opacity: 0.5;
+    cursor: pointer;
+}
+.intro .video-controller .left .icon.play {
+
+    background-image: url('../images/Play.png');
+    width: 16px;
+    height: 16px;
+}
+.intro .video-controller .left .icon.pause {
+
+    background-image: url('../images/pause.png');
+    width: 16px;
+    height: 21px;
+}
+
+/* Animation */
+
+.init{
+
+    overflow: hidden;
+    background: #000;
+}
+
+.init nav{
+
+    color: rgba(255,255,255,0.7);
+}
+.init nav .logo{
+
+    background-image: url('../images/travelcircus_logo_white.png');
+}
+.init nav .menu i{
+
+    background: rgba(255,255,255,0.7);
+}
+
+
+
+.init{
+
+    transition: background 0.5s 0.75s;
+}
+
+.init nav{
+
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+
+.init .page{
+
+    transform: translateY(1rem);
+    opacity: 0;
+}
+.intro video{
+
+    transition-delay: 0.3s;
+}
+.run video{
+
+    transform: translate(-50%, -50%) scale(1.2);
+    opacity: 0;
+}
+
+.run .intro .video-controller {
+
+    bottom: 0;
+    opacity: 0;
+}
+
+
+.run {
+
+    background: #fff;
+}

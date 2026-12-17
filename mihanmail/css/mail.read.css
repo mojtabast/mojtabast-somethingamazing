@@ -1,0 +1,215 @@
+.left .tools.tools{
+	border-bottom: 1px solid #f1f1f1;
+}
+.left .color .colors.show.show{
+	right: -3.5rem;
+	margin-right: 0;
+	margin-top: 0;
+	top: 0;
+}
+.email-title{
+	height: 3.5rem;
+	border-bottom: 1px solid #f5f5f5;
+	padding: 0.5rem 1rem;
+	box-shadow: 0 3px 10px -2px rgba(238, 238, 238, 0.1);
+}
+.email-title .star{
+
+}
+.email-title h2{
+	font: 1.3rem/1.3rem yekan;
+	font-weight: normal;
+	display: inline-block;
+	color: #555;
+}
+.email-contact{
+	float: left;
+}
+.email-contact-pp{
+	display: inline-block;
+	position: relative;
+	border-radius: 100%;
+	overflow: hidden;
+	margin-left: 0.75rem;	
+}
+.email-contact .addToContacts{
+	position: absolute;
+	width: 100%;
+	height: 100%;
+	top: 0;
+	right: 0;
+	opacity: 0;
+	-webkit-transition: opacity 0.5s;
+	transition: opacity 0.5s;	
+}
+.email-contact .addToContacts:hover{
+	background: rgba(255,255,255,0.8);
+	opacity: 1;
+}
+.email-contact .addToContacts i{
+	color: #fff;
+	display: block;
+	position: absolute;
+	top: 50%;
+	right: 50%;
+	margin-top: -0.75rem;
+	margin-right: -0.75rem;
+	font-size: 1.5rem;
+}
+.email-contact-pp img{
+	width: 3rem;
+	height: 3rem;
+	vertical-align: middle;	
+}
+.email-contact-info{
+	display: inline-block;
+	vertical-align: top;
+}
+.email-contact-info span{
+	display: block;
+	font: 1.3rem/2rem mitra;
+}
+.email-contact-info span:last-child{
+	font: 0.8rem/0.8rem arial;
+}
+.email-content{
+	
+}
+.email-content iframe{
+	width: 100%;
+	min-height: 30rem;
+}
+.email-reply{
+
+}
+.email-reply .profile-picture{
+	width: 10%;
+	float: right;
+	padding: 2.5%;
+	padding-top: 1%;
+}
+.email-reply .profile-picture img{
+	width: 3rem;
+	height: 3rem;	
+	border-radius: 100%;
+	margin: auto;
+	display: block;
+}
+.email-reply .reply{
+	width: 83.5%;
+	float: right;
+	position: relative;
+	margin-left: 1.5%;
+	margin-bottom: 1rem;
+}
+.email-reply .reply .content{
+	border: 1px solid #f5f5f5;
+	border-radius: 3px;
+}
+.email-reply .content:before{
+	position: absolute;
+	right: -0.5rem;
+	top: 1rem;
+	display: inline-block;
+	border-left: 0.6rem solid #f1f1f1;
+	border-top: 0.6rem solid transparent;
+	border-bottom: 0.6rem solid transparent;
+	content: '';
+	z-index: 1;	
+}
+.email-reply .content:after{
+	position: absolute;
+	right: -0.4rem;
+	top: 1.05rem;	
+	display: inline-block;
+	border-left: 0.5rem solid #fff;
+	border-top: 0.5rem solid transparent;
+	border-bottom: 0.5rem solid transparent;
+	content: '';
+	z-index: 3;
+}
+.email-reply .reply .to{
+	width: 98%;
+	padding: 1% 1% 0 1%;
+	direction: ltr;
+	border-bottom: 1px solid #f9f9f9;
+}
+.email-reply .reply .to input{
+	width: 10rem;
+	border: 0;
+	outline: 0;
+	display: inline-block;
+}
+.email-reply .reply .toTXT{
+	direction:rtl;
+	display: inline-block;
+	text-align: right;
+	float: right;
+}
+.email-reply .reply .emailTo span{
+	background: #f5f5f5;
+	display: inline-block;
+	padding: 0.5rem 0.5rem;
+	border-radius: 3px;
+	color: #444;
+	margin-right: 0.5rem;
+	margin-bottom: 0.5rem;
+	font: 1rem arial;
+}
+.email-reply .reply .emailTo span:hover{
+	background: #f1f1f1;
+}
+.email-reply .reply .emailTo span i{
+	display:inline-block;
+	vertical-align: middle;
+	padding: 0.2rem;
+	font-size: 0.8rem;
+	margin-left: 0.2rem;
+	border-radius: 100%;	
+}
+.email-reply .reply .emailTo span i:hover{
+	background: #f5f5f5;
+	cursor: pointer;
+}
+.email-reply .reply textarea{
+	width: 97%;
+	padding: 1%;
+	outline: 0;
+	position: relative;
+	z-index: 2;
+	min-height: 4rem;
+	border: 0;
+	resize: none;
+	font-family: tahoma;
+}
+.email-reply .bar{
+	background: #f7f7f7;
+	padding: 1%;
+}
+.email-reply .bar .attach{
+	display: inline-block;
+	padding: 0.6rem;
+	line-height: 0;
+	border-radius: 3px;
+	cursor: pointer;
+}
+.email-reply .bar .attach:hover{
+	background: #eee;
+}
+.email-reply .bar .attach i{
+}
+.email-reply .bar input{
+	float: left;
+	padding: 0.3rem 1rem;
+	background: #61D879;
+	border: 0;
+	color: #fff;
+	font: 1rem yekan;
+	cursor: pointer;
+	border-radius: 0.2rem;
+	display: inline-block;
+	vertical-align: middle;
+}
+.email-reply .bar input:hover{
+	background: #5DCA73;
+}

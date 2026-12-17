@@ -1,0 +1,868 @@
+@font-face{font-family:koodak;font-style:normal;src:url("../fonts/BKoodakBold.ttf") format("truetype");}
+@font-face{font-family: yekan;src: url('../fonts/BYekan.ttf') format('TrueType');}
+@font-face{font-family: mitra;src: url('../fonts/BMitra.ttf') format('TrueType');}
+/* 00B37A */
+html,body{
+    width: 100%;
+    height: 100%;
+}
+body{
+    margin: 0;
+    padding: 0;
+    font: 1.1rem/1.5 mitra;
+    direction: rtl;
+    text-align: right;
+}
+a{
+    text-decoration: none;
+}
+.group:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+
+.halfhead{
+	width: 100%;
+	height: 50%;
+	background: url('../img/intro.jpg');
+	background-size: 100% auto;
+	background-size: cover;
+	background-position: 0 0;
+	position: relative;
+}
+.halfhead .bg{
+	width: 100%;
+	height: 100%;
+	background: rgba(0,0,0,0.5);
+}
+.halfhead nav{
+	display: block;
+	width: 97%;
+	padding: 1.5%;
+}
+.halfhead nav .logo{
+    float: right;
+    font: 2rem/1.7rem yekan;
+    display: block;
+    color: #fff;
+}
+.halfhead nav ul{
+    list-style: none;
+    float: left;
+	margin: 0;
+}
+.halfhead nav ul li{
+    float: right;
+    margin-right: 1rem;
+}
+.halfhead nav ul li a{
+    font: 1.4rem yekan;
+    color: rgba(255,255,255,0.6);
+}
+.halfhead nav .backTohome{
+	color: rgba(255,255,255,0.6);
+}
+.halfhead nav .backTohome span{
+	display: inline-block;
+}
+.halfhead nav .backTohome i{
+	vertical-align: sub;
+	margin-left: 0.3rem;
+	display: inline-block;
+}
+.halfhead nav .backTohome:hover{
+	color: #fff;
+}
+.halfhead nav .backTohome:hover i{
+	-webkit-animation: backTohome 0.5s infinite alternate;
+	animation: backTohome 0.5s infinite alternate;
+}
+.halfhead nav ul li a:hover{
+    color: #fff;
+}
+.halfhead nav .register-btn{
+	background: #00B37A;
+	padding: 0.2rem 1rem;
+	border-radius: 0.2rem;
+	color: #fff;
+}
+.halfhead nav .register-btn:hover{
+	background: #009B69;
+	color: #eee;
+}
+.halfhead .center{
+	position: absolute;
+	bottom: 10%;
+	left: 50%;
+	-webkit-transform: translateX(-50%);
+	transform: translateX(-50%);
+}
+.halfhead .center .title{
+	position: relative;
+	font: 3rem yekan;
+	color: #fff;
+	overflow: hidden;
+
+}
+.halfhead .center .place{
+	-webkit-transform: translateX(50%);
+	transform: translateX(50%);
+	left: -50%;
+	position: relative;
+	display: inline-block;
+}
+.halfhead .title>i{
+	vertical-align: sub;
+	margin-left: 0.5rem;
+}
+.halfhead .center .title .text{
+	display: inline-block;
+	-webkit-transition: all 0.75s 0.75s;
+	transition: all 0.75s 0.75s;
+}
+.halfhead .center .title .text>span{
+	display: inline-block;
+	position: relative;
+	bottom: 0;
+	right: 0;
+	-webkit-transition: all 0.5s;
+	transition: all 0.5s;
+	opacity: 1;
+}
+.halfhead .center .title .text>span span{
+	-webkit-transition: all 0.5s;
+	transition: all 0.5s;
+	opacity: 1;
+	width: 100%;
+	position: relative;
+	bottom: 0;
+	right: 0;
+}
+.halfhead .center .title .text>div{
+	position: absolute;
+	bottom: 0;
+	-webkit-transform: translateX(100%);
+	transform: translateX(100%);
+	-webkit-transition: all 0.5s;
+	transition: all 0.5s;
+	opacity: 0;
+}
+.halfhead .center .title .text>div input{
+	width: 25rem;
+	height: 4.5rem;
+	padding: 0 0.5rem;
+	padding-left: 3rem;
+	background: rgba(255, 255, 255, 0.25);
+	color: #fff;
+	font: 2.6rem yekan;
+	outline: 0;
+	border: 0;
+	border-radius: 0.2rem;
+	box-shadow: inset 0 5px 5px -5px rgba(255,255,255,0.15);
+}
+.halfhead .center .title .text>div span{
+	position: absolute;
+	left: 0;
+	top: 0;
+	width: 2.5rem;
+	height: 4.5rem;
+	display: block;
+}
+.halfhead .center .title .text>div .backInSearch{
+	position: relative;
+	display: inline-block;
+	-webkit-transform: translateY(-50%);
+	transform: translateY(-50%);
+	top: 50%;
+	font-size: 1.5rem;
+	color: rgba(255, 255, 255, 0.15);
+	cursor: pointer;
+}
+.halfhead .center .title .text>div .backInSearch:hover{
+	color: rgba(255, 255, 255, 0.5);
+}
+
+.halfhead .center .title .text>div input::-webkit-input-placeholder,.halfhead .center .title .text>div input:-moz-placeholder,.halfhead .center .title .text>div input::-moz-placeholder,.halfhead .center .title .text>div input:-ms-input-placeholder{
+   color: rgba(255, 255, 255, 0.1);
+}
+
+.halfhead .title a{
+	color: rgba(255, 255, 255, 0.2);
+	font-size: 2rem;
+}
+.halfhead .title a:hover i{
+	color: rgba(255, 255, 255, 0.5);
+}
+.halfhead .title a .pipe{
+	width: 1rem;
+	height: 2rem;
+	display: inline-block;
+	position:relative;
+}
+.halfhead .title a .pipe>span{
+	position: absolute;
+	-webkit-transition: all 1s;
+	transition: all 1s;
+	right: 0;
+}
+.halfhead .foundedCat{
+	margin-top: 1.5rem;
+	text-align: center;
+}
+.halfhead .foundedCat .animation:nth-child(1){
+	-webkit-animation: foundedCat 0.5s 1s;
+	animation: foundedCat 0.5s 1s;
+}
+.halfhead .foundedCat .animation:nth-child(2){
+	-webkit-animation: foundedCat 0.5s 2s;
+	animation: foundedCat 0.5s 2s;
+}
+.halfhead .foundedCat .animation:nth-child(3){
+	-webkit-animation: foundedCat 0.5s 3s;
+	animation: foundedCat 0.5s 3s;
+}
+@-webkit-keyframes foundedCat{
+	0%{-webkit-transform: scale(1) translateY(0);}
+	50%{-webkit-transform: scale(1.1) translateY(-50%);}
+	100%{-webkit-transform: scale(1) translateY(0);}
+}
+@keyframes foundedCat{
+	0%{transform: scale(1) translateY(0);}
+	50%{transform: scale(1.1) translateY(-50%);}
+	100%{transform: scale(1) translateY(0);}
+}
+.halfhead .foundedCat>div{
+	display: inline-block;
+	margin-left: 0.5rem;
+	font: 1.1rem yekan; 
+	color: rgba(255, 255, 255, 0.7);
+}
+.halfhead .foundedCat>div span{
+	display: inline-block;
+	min-width: 1.8rem;
+	min-height: 1.8rem;
+	background: rgba(255, 255, 255, 0.1);
+	border-radius: 100%;
+}
+/* transition */
+.halfhead .center .title .search{
+	width: 25rem;
+	overflow: hidden;
+}
+.halfhead .center .title .search>div{
+	-webkit-transform: translateX(0);
+	transform: translateX(0);
+	opacity: 1;
+	-webkit-transition-delay: 0.9s;
+	transition-delay: 0.9s;
+}
+.halfhead .center .title .search>span {
+	position: absolute;
+	right: -100%;
+	bottom: 0;
+	opacity: 0;
+}
+.halfhead .center .go>span{
+	-webkit-animation: pipeToright 1.5s;
+	animation: pipeToright 1.5s;
+}
+@-webkit-keyframes pipeToright{
+	0%{right: 0}
+	50%{right: -25rem;}
+	100%{right: 0}
+}
+@keyframes pipeToright{
+	0%{right: 0}
+	50%{right: -25rem;}
+	100%{right: 0}
+}
+
+@-webkit-keyframes backTohome{
+	0%{-webkit-transform: translateX(0);}
+	100%{-webkit-transform: translateX(0.5rem);}
+}
+@keyframes backTohome{
+	0%{-webkit-transform: translateX(0);}
+	100%{transform: translateX(0.5rem);}
+}
+
+
+/* Loading */
+.earth{
+	width: 25rem;
+	padding-top: 25rem;
+	position: fixed;
+	left: 50%;
+	top: 50%;
+	-webkit-transform: translate(-50%,-50%);
+	-moz-transform: translate(-50%,-50%);
+	transform: translate(-50%,-50%);
+	display: none;
+	z-index: 2995;
+	overflow: hidden;
+	border-radius: 100%;
+}
+.earth .elements{
+	position: absolute;
+	top: 0;
+	left: 3%;
+	width: 100%;
+	height: 100%;
+	border-radius: 100%;
+	overflow: hidden;	
+}
+.earth .sky{
+	position: relative;
+	width: 100%;
+	height: 60%;
+	background: #8FBAE0;
+	-webkit-animation: sky 30s 3s;
+	-moz-animation: sky 30s 3s;
+	animation: sky 30s 3s;
+}
+@-webkit-keyframes sky{
+	0%{	background: #8FBAE0;}
+	20%{background: #A4D1FA;}
+	40%{background: #A4D1FA;}
+	60%{background: #8FBAE0;}
+	80%{background: #4C7192;}
+	100%{background: #4C7192;}
+}
+@-moz-keyframes sky{
+	0%{	background: #8FBAE0;}
+	20%{background: #A4D1FA;}
+	40%{background: #A4D1FA;}
+	60%{background: #8FBAE0;}
+	80%{background: #4C7192;}
+	100%{background: #4C7192;}
+}
+@keyframes sky{
+	0%{	background: #8FBAE0;}
+	20%{background: #A4D1FA;}
+	40%{background: #A4D1FA;}
+	60%{background: #8FBAE0;}
+	80%{background: #4C7192;}
+	100%{background: #4C7192;}
+}
+.earth .tree{
+	position: absolute;
+	left: 10%;
+	bottom: 0;
+	height: 50%;
+	width: 30%;
+}
+.earth .tree .trunk{
+	position: absolute;
+	top: 40%;
+	left: 42.5%;
+	width: 15%;
+	height: 60%;
+	background: #D8A369;
+	border-radius: 3px 3px 0 0;
+}
+.earth .tree .trunk:after{
+	display: block;
+	position: absolute;
+	width: 30%;
+	height: 50%;
+	background: #D8A369;
+	content: '';
+	-webkit-transform: rotate(-50deg);
+	-moz-transform: rotate(-50deg);
+	transform: rotate(-50deg);
+	left: -40%;
+	bottom: 50%;
+	border-radius: 3px 3px 0 0;
+}
+.earth .tree .trunk:before{
+	display: block;
+	position: absolute;
+	width: 30%;
+	height: 50%;
+	background: #D8A369;
+	content: '';
+	-webkit-transform: rotate(30deg);
+	-moz-transform: rotate(30deg);
+	transform: rotate(30deg);
+	right: -40%;
+	bottom: 30%;
+	border-radius: 3px 3px 0 0;
+}
+.earth .tree .leafs{
+	position: absolute;
+	top: 5%;
+	left: 10%;
+	width: 80%;
+	height: 80%;
+	background: #83D174;
+	border-radius: 100%;
+}
+.earth .sun{
+	position: absolute;
+	width: 10%;
+	height: 16.5%;
+	border-radius: 100%;
+	box-shadow: -1px 2px 10px rgba(252, 236, 123,0.8),
+				-1px 5px 50px rgba(252, 236, 123,0.8),
+				-1px 8px 80px rgba(252, 236, 123,0.6),
+				-1px 8px 120px rgba(252, 236, 123,0.6);
+	background: #FCEC7B;
+	right: 5%;
+	bottom: 10%;
+	-webkit-animation: sun 30s 3s;
+	-moz-animation: sun 30s 3s;
+	animation: sun 30s 3s;
+}
+@-webkit-keyframes sun{
+	0%{	right: 5%;bottom: 10%;}
+	20%{right: 20%;bottom: 50%;}
+	40%{right: 45%;bottom: 70%;}
+	60%{right: 90%;bottom: 20%;}
+	80%{right: 120%;bottom: 10%;}
+	100%{right: 120%;bottom: 10%;background: #FFCC8B;box-shadow: -1px 2px 10px rgba(255, 204, 139,0.8),1px 5px 50px rgba(255, 204, 139,0.8),-1px 8px 80px rgba(255, 204, 139,0.6),-1px 8px 120px rgba(255, 204, 139,0.6);}
+}
+@-moz-keyframes sun{
+	0%{	right: 5%;bottom: 10%;}
+	20%{right: 20%;bottom: 50%;}
+	40%{right: 45%;bottom: 70%;}
+	60%{right: 90%;bottom: 20%;}
+	80%{right: 120%;bottom: 10%;}
+	100%{right: 120%;bottom: 10%;background: #FFCC8B;box-shadow: -1px 2px 10px rgba(255, 204, 139,0.8),1px 5px 50px rgba(255, 204, 139,0.8),-1px 8px 80px rgba(255, 204, 139,0.6),-1px 8px 120px rgba(255, 204, 139,0.6);}
+}
+@keyframes sun{
+	0%{	right: 5%;bottom: 10%;}
+	20%{right: 20%;bottom: 50%;}
+	40%{right: 45%;bottom: 70%;}
+	60%{right: 90%;bottom: 20%;}
+	80%{right: 120%;bottom: 10%;}
+	100%{right: 120%;bottom: 10%;background: #FFCC8B;box-shadow: -1px 2px 10px rgba(255, 204, 139,0.8),1px 5px 50px rgba(255, 204, 139,0.8),-1px 8px 80px rgba(255, 204, 139,0.6),-1px 8px 120px rgba(255, 204, 139,0.6);}
+}
+.earth .night{
+	position: absolute;
+	top: 0;
+	left: 0;
+	height: 100%;
+	width: 100%;
+	opacity: 0;
+	-webkit-animation: night 8s 25s;
+	-moz-animation: night 8s 25s;
+	animation: night 8s 25s;
+}
+@-webkit-keyframes night{
+	0%{opacity: 0;}
+	10%{opacity: 1;}
+	90%{opacity: 1;}
+	100%{opacity: 0;}	
+}
+@-moz-keyframes night{
+	0%{opacity: 0;}
+	10%{opacity: 1;}
+	90%{opacity: 1;}
+	100%{opacity: 0;}	
+}
+@keyframes night{
+	0%{opacity: 0;}
+	10%{opacity: 1;}
+	90%{opacity: 1;}
+	100%{opacity: 0;}	
+}
+.earth .night .moon{
+	position: absolute;
+	right: 35%;
+	top: 10%;
+	width: 6%;
+	height: 10%;
+	background: #FFFDCF;
+	border-radius: 50%;
+}
+.earth .night .moon:after{
+	background: #4C7192;
+	width: 70%;
+	height: 70%;
+	position: absolute;
+	left: -10%;
+	top: 15%;
+	border-radius: 50%;
+	content: '';
+}
+.earth .night .star{
+	position: absolute;
+	width: 2px;
+	height: 4px;
+	background: #FFFDCF;
+	border-radius: 40%;
+	box-shadow: 0 0 5px 0px #FFFFFF,0 0 10px 1px #FFFFFF,0 0 15px 1px #FFFFFF;
+}
+.earth .night .star:after{
+	position: absolute;
+	right: -1px;
+	top: 1px;
+	width: 4px;
+	height: 2px;
+	background: #FFFDCF;
+	border-radius: 40%;	
+	content: '';
+}
+.earth .cloud{
+	position: absolute;
+	height: 10%;
+	width: 15%;
+	right: -30%;
+	top: 20%;
+	background: #fff;
+	border-radius: 50%;
+	-webkit-animation: cloud 20s 10s;
+	-moz-animation: cloud 20s 10s;
+	animation: cloud 20s 10s;
+}
+.earth .cloud:after{
+	position: absolute;
+	width: 50%;
+	height: 100%;
+	top: -40%;
+	left: 5%;
+	background: #fff;
+	border-radius: 100%;
+	content: '';
+}
+.earth .cloud:before{
+	position: absolute;
+	width:60%;
+	height: 90%;
+	top: -30%;
+	right: 10%;
+	background: #fff;
+	border-radius: 100%;
+	content: '';
+}
+@-webkit-keyframes cloud{
+	0%{	right: -25%;}
+	100%{right: 125%;}
+}
+@-moz-keyframes cloud{
+	0%{	right: -25%;}
+	100%{right: 125%;}
+}
+@keyframes cloud{
+	0%{	right: -25%;}
+	100%{right: 125%;}
+}
+.earth .car{
+	position: absolute;	
+	width: 30%;
+	height: 40%;
+}
+.earth .car1{
+	left: -30%;
+	top: -15%;
+	-webkit-animation: car 5s;
+	-moz-animation: car 5s;
+	animation: car 5s;
+}
+.earth .car2{
+	right: -30%;
+	top: 17%;
+	-webkit-animation: car2 5s 20s;
+	-moz-animation: car2 5s 20s;
+	animation: car2 5s 20s;
+}
+@-webkit-keyframes car{
+	0%{left: -30%;}
+	100%{left: 130%;}
+}
+@-moz-keyframes car{
+	0%{left: -30%;}
+	100%{left: 130%;}
+}
+@keyframes car{
+	0%{left: -30%;}
+	100%{left: 130%;}
+}
+@-webkit-keyframes car2{
+	0%{right: -30%;}
+	100%{right: 130%;}
+}
+@-moz-keyframes car2{
+	0%{right: -30%;}
+	100%{right: 130%;}
+}
+@keyframes car2{
+	0%{right: -30%;}
+	100%{right: 130%;}
+}
+.earth .car .back{
+	position: absolute;
+	width: 10%;
+	bottom: 10%;
+	height: 50%;
+	background: #ed5749;
+	border-radius: 100%;
+}
+.earth .car1 .back{
+	left: 7%;
+}
+.earth .car2 .back{
+	right: 7%;
+}
+.earth .car .back:before{
+	position: absolute;
+	width: 30%;
+	height: 30%;
+	top: 30%;
+	background: #fff;
+	content: '';		
+}
+.earth .car1 .back:before{
+	left: 0;
+	border-radius: 30% 50% 20% 20%/30% 50% 20% 20%;	
+}
+.earth .car2 .back:before{
+	right: 0;
+	border-radius: 50% 30% 20% 20%;	
+}
+.earth .car .body{
+	position: absolute;
+	bottom: 10%;
+	width: 70%;
+	height: 83%;
+	background: #ed5749;	
+}
+.earth .car1 .body{
+	left: 10%;
+	border-radius: 10% 40% 0 0/20% 100% 0 0;
+}
+.earth .car2 .body{
+	right: 10%;
+	border-radius: 40% 10% 0 0/100% 20% 0 0;
+}
+.earth .car .body:after{
+	position: absolute;
+	width: 30%;
+	height: 35%;
+	top: 10%;
+	background: #8badb6;
+	border-radius: 50% 30% 20% 20%/50% 30% 20% 20%;
+	content: '';	
+}
+.earth .car1 .body:after{
+	left: 10%;
+}
+.earth .car2 .body:after{
+	left: 20%;
+}
+.earth .car .body:before{
+	position: absolute;
+	width: 30%;
+	height: 35%;
+	top: 10%;
+	background: #8badb6;
+	border-radius: 30% 50% 20% 20%/30% 50% 20% 20%;
+	content: '';	
+}
+.earth .car1 .body:before{
+	right: 20%;
+}
+.earth .car2 .body:before{
+	right: 10%;
+}
+.earth .car .front{
+	position: absolute;
+	bottom: 10%;
+	width: 20%;
+	height: 30%;
+	background: #ed5749;	
+}
+.earth .car1 .front{
+	right: 10%;
+	border-radius: 0 5px 7px 0;
+}
+.earth .car2 .front{
+	left: 10%;
+	border-radius: 5px 0 0 7px;
+}
+.earth .car .front:before{
+	position: absolute;
+	width: 100%;
+	height: 100%;
+	bottom: 40%;
+	background: #ed5749;
+	content: '';
+}
+.earth .car1 .front:before{
+	-webkit-transform: rotate(30deg);
+	-moz-transform: rotate(30deg);
+	transform: rotate(30deg);
+	right: 8%;
+	border-radius: 0 5px 0 0;
+}
+.earth .car2 .front:before{
+	-webkit-transform: rotate(-30deg);
+	-moz-transform: rotate(-30deg);
+	transform: rotate(-30deg);
+	left: 8%;
+	border-radius: 5px 0 0 0;
+}
+.earth .car .front:after{
+	position: absolute;
+	width: 40%;
+	height: 40%;
+	bottom: 50%;
+	background: #FFD600;
+	content: '';	
+}
+.earth .car1 .front:after{
+	border-radius: 100% 10% 10% 100%;
+	right: 0;	
+}
+.earth .car2 .front:after{
+	left: 0;
+	border-radius: 10% 100% 100% 10%;
+}
+.earth .car .wheels{
+	position: absolute;	
+	bottom: 0;
+	width: 20%;
+	height: 40%;
+	border-radius: 100%;
+	background: #333;
+}
+.earth .car1 .wheels.backW{
+	left: 15%;
+}
+.earth .car2 .wheels.backW{
+	left: 30%;
+}
+.earth .car1 .wheels.frontW{
+	right: 30%;
+}
+.earth .car2 .wheels.frontW{
+	right: 15%;
+}
+.earth .car .wheels:before{
+	position: absolute;
+	top: 15%;
+	left: 15%;
+	width: 70%;
+	height: 70%;
+	background: #eee;
+	border-radius: 100%;
+	content: '';
+}
+.earth .car .music{
+	position: absolute;
+	top: 0;
+	left: 25%;
+}
+.earth .car .music span{
+	position: absolute;
+	top: 0;
+	left: 0;
+	-webkit-animation: musicNote 1.5s infinite;
+	-moz-animation: musicNote 1.5s infinite;
+	animation: musicNote 1.5s infinite;
+}
+.earth .car .music span:first-child{
+	top: -1.5rem;
+	left: -1rem;
+	-webkit-animation-delay: 0.3s;
+	-moz-animation-delay: 0.3s;
+	animation-delay: 0.3s;
+}
+.earth .car .music span:last-child{
+	top:-2rem;
+	left: 2rem;
+	-webkit-animation-delay: 0.1s;
+	-moz-animation-delay: 0.1s;
+	animation-delay: 0.1s;
+}
+@-webkit-keyframes musicNote{
+	0%{opacity: 0;}
+	50%{opacity: 1;}
+	100%{opacity: 0;top: -5rem;}
+}
+@-moz-keyframes musicNote{
+	0%{opacity: 0;}
+	50%{opacity: 1;}
+	100%{opacity: 0;top: -5rem;}
+}
+@keyframes musicNote{
+	0%{opacity: 0;}
+	50%{opacity: 1;}
+	100%{opacity: 0;top: -5rem;}
+}
+.earth .ground{
+	position: relative;
+	width: 100%;
+	height: 40%;
+	background: #91E25A;
+}
+.earth .road{
+	position: absolute;
+	width: 100%;
+	height: 50%;
+	top: 10%;
+	background: #747474;
+}
+.earth .road span{
+	position: absolute;
+	top: 45%;
+	left: 0;
+	width: 30%;
+	height: 10%;
+	background: #fff;
+}
+.earth .road:after{
+	position: absolute;
+	top: 45%;
+	right: 0;
+	width: 30%;
+	height: 10%;
+	background: #fff;
+	content: '';
+}
+.earth .road:before{
+	position: absolute;
+	top: 45%;
+	left: 35%;
+	width: 30%;
+	height: 10%;
+	background: #fff;
+	content: '';
+}
+.earth .end{
+	position: absolute;
+	top: 0;
+	left:0;
+	width: 100%;
+	height: 100%;
+	background: rgba(255,255,255,0.8);
+	opacity: 0;
+	-webkit-animation: end 1s 33s forwards;
+	-moz-animation: end 1s 33s forwards;
+	animation: end 1s 33s forwards;
+}
+.earth .end .txt{
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	width: 80%;
+	-webkit-transform: translate(-50%,-50%);
+	-moz-transform: translate(-50%,-50%);
+	transform: translate(-50%,-50%);
+	font: 1.2rem yekan;
+	text-align: center;
+}
+@-webkit-keyframes end{
+	0%{opacity: 0;}
+	100%{opacity: 1;}
+}
+@-moz-keyframes end{
+	0%{opacity: 0;}
+	100%{opacity: 1;}
+}
+@keyframes end{
+	0%{opacity: 0;}
+	100%{opacity: 1;}
+}

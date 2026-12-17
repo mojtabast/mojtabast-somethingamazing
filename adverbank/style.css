@@ -1,0 +1,56 @@
+@font-face{
+	font-family: yekan;
+	src: url('fonts/BYekan.ttf') format('TrueType');
+}
+@font-face{
+	font-family: mitra;
+	src: url('fonts/is.ttf') format('TrueType');
+}
+html,body{
+
+	font: 1rem/2 mitra;
+}
+body{
+	margin: 0;
+	padding: 0;
+	direction: rtl;
+	background: #eee;
+}
+a{
+	color: #111;
+	text-decoration: none;
+}
+.page{
+	width: 50%;
+	background: #fff;
+	margin: auto;
+	margin-top: 2rem;
+	padding: 1rem;
+	box-shadow: 0 0 5px rgba(0, 0, 0, 0.12);
+}
+.project-name{
+	text-align: center;
+	font: 3rem yekan;
+	color: #999;
+}
+.part{
+	margin-bottom: 3rem;
+}
+.part .title{
+	font: 1.5rem yekan;
+	text-align: center;
+	margin-bottom: 0.5rem;
+	color: #333;
+}
+.content a{
+	display: inline-block;
+	width: 49%;
+	font: 1rem yekan;
+	padding: 2% 0;
+	color: #555;
+	text-align: center;
+}
+.content a:hover{
+	
+	background: #FFFCD3;
+}

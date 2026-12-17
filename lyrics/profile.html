@@ -1,0 +1,149 @@
+<html>
+    <head>
+        
+        <title> پروفایل مجتباست </title>
+        
+        <meta http-equiv="content-type" content="text/html; charset=UTF-8">
+        
+        <link rel="stylesheet" type="text/css" href="style.css" />
+        
+    </head>
+    <body>
+		<section class="profile-page">
+			<div class="bg"></div>
+			<div class="content">
+				<nav>
+					<a href="index.html" class="logo">لوگوی سایت</a>
+					<ul>
+						<li><a href="#">بلاگ</a></li>
+						<li><a href="#">تماس با ما</a></li>
+						<li><a href="login.html" class="register-btn">ورود</a></li>
+					</ul>
+				</nav>
+				<div class="top">
+					<div class="profile">
+							<div class="profile-picture">
+								<img src="img/profile-picture/m.jpg">
+							</div>
+							<div class="profile-base">
+								<div class="profile-info">
+									<span class="name">
+										<div class="position">
+											<div class="current">
+												<span>مجتباست</span>
+												<div class="edit"><i class="icon-pencil"></i>ویرایش اطلاعات</div>
+											</div>
+											<div class="editField">
+												<div class="field">
+													<span>نام و نام خانوادگی:</span>
+													<input type="text" value="مجتباست">
+												</div>
+												<div class="field">
+													<span>ایمیل:</span>
+													<input type="text" value="mojtabastt@gmail.com">
+												</div>
+												<div class="field">
+													<span>تغییر گذرواژه</span>
+													<input type="password" placeholder="گذرواژه‌ی کنونی">
+													<input type="password" placeholder="گذرواژه‌ی جدید">
+												</div>
+												<div class="field">
+													<a href="#" class="ok">ذخیره</a>
+													<a href="#" class="cancel">انصراف</a>
+												</div>												
+											</div>
+										</div>
+									</span>
+									<span class="reg">نام‌نویسی شده در 2 مهر 74</span>
+								</div>
+								<div class="profile-count">
+									<span><div class="number">11</div><div class="title"><span>خواننده</span> را دنبال می‌کند</div></span>
+									<span><div class="number">22</div><div class="title"><span>متن آهنگ</span> افزوده است</div></span>
+								</div>
+							</div>
+<!-- 							<div class="edit">
+								test
+							</div> -->
+					</div>
+				</div>
+				<div class="profile-activity">
+					<div class="title"><div class="line"></div><div class="text">فعالیت‌های اخیر</div><div class="line"></div></div>
+					<div class="recent">
+						<a href="#">
+							<img src="img/singers/sadegh.jpg">
+							<span>صادق را دنبال کرد</span>
+						</a>
+						<a href="#">
+							<img src="img/sis.jpg">
+							<span>آلبوم سیس را افزود</span>
+						</a>
+						<a href="#">
+							<img src="img/singers/yas.jpg">
+							<span>یاس را دنبال کرد</span>
+						</a>
+						<a href="#">
+							<img src="img/albums/sadegh-parvaresh.jpg">
+							<span>آلبوم پرورش را افزود</span>
+						</a>						
+						<a href="#">
+							<img src="img/albums/sadegh-sarbaze-khoda.jpg">
+							<span>آلبوم سرباز خدا را افزود</span>
+						</a>
+						<a href="#">
+							<img src="img/singers/shakira.jpg">
+							<span>شکیرا را دنبال کرد</span>
+						</a>
+						<a href="#">
+							<img src="img/profile-picture/jigar.jpg">
+							<span>مهدی را دنبال کرد</span>
+						</a>
+						<a href="#">
+							<img src="img/singers/erfan.jpg">
+							<span>عرفان را دنبال کرد</span>
+						</a>
+						<a href="#">
+							<img src="img/albums/sadegh-sarbaze-khoda.jpg">
+							<span>آلبوم سکوت را افزود</span>
+						</a>
+						<a href="#">
+							<img src="img/albums/sadegh-parvaresh.jpg">
+							<span>آلبوم پرورش را افزود</span>
+						</a>
+					</div>
+				</div>
+				
+					<div class="profile-drafts">
+						<div class="title"><div class="line"></div><div class="text">پیش‌نویس‌ها</div><div class="line"></div></div>
+						<div class="drafts">
+							<a href="#">آسمون آبی <span>پیش‌نویس شده در 1374/7/2</span></a>
+							<a href="#">سرباز خدا <span>پیش‌نویس شده در 1374/7/2</span></a>
+							<a href="#">آدمک <span>پیش‌نویس شده در 1374/7/2</span></a>
+							<a href="#">کما <span>پیش‌نویس شده در 1374/7/2</span></a>
+						</div>
+					</div>
+			</div>
+		</section>
+
+        <footer class="index-footer">
+            <div class="right">
+                <a href="#">حریم خصوصی</a>
+                <a href="#">شرایط استفاده</a>
+                <a href="#">بلاگ</a>
+            </div>
+            <div class="left">
+                <a href="#"><i class="icon-twitter"></i></a>
+                <a href="#"><i class="icon-facebook"></i></a>
+            </div>
+        </footer>
+		<script type="text/javascript">
+		document.querySelector('.name .current').onclick = function(){
+			document.querySelector('.name .editField').classList.add('open');
+			return false;
+		}
+		document.querySelector('.name .cancel').onclick = function(){
+			document.querySelector('.name .editField').classList.remove('open');
+			return false;
+		}
+		</script>
+    </body>
+</html>
